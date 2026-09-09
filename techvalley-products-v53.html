@@ -1,0 +1,2099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tech Valley Pakistan Products — Google for Education, Gemini for Education, Chrome Education Upgrade, Chromebooks and Google Workspace.">
+<title>Products — Tech Valley Pakistan v53</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto+Mono:wght@400;500&family=Roboto:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --yellow:#FBBC05;
+  --yellow-2:#FFD54A;
+  --yellow-soft:#FFF5C7;
+  --yellow-pale:#FFFBEA;
+  --yellow-deep:#8A6500;
+  --yellow-em:#EFAA00;
+  --yellow-dark:#302300;
+  --ink:#202124;
+  --black:#101113;
+  --gray:#5F6368;
+  --gray-soft:#80868B;
+  --bg:#FFFFFF;
+  --bg-soft:#F7F8FA;
+  --border:#E6E8EB;
+  --radius-xl:38px;
+  --radius-lg:28px;
+  --radius-md:20px;
+  --radius-sm:12px;
+  --font-display:'Roboto',Arial,sans-serif;
+  --font-serif:'Instrument Serif',Georgia,serif;
+  --font-body:'Roboto',Arial,sans-serif;
+  --font-mono:'Roboto Mono',monospace;
+  --shadow:0 32px 80px -42px rgba(76,55,0,.34);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-body);color:var(--ink);background:#fff;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden
+}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+ul{list-style:none}
+.wrap{max-width:1360px;margin:0 auto;padding:0 24px}
+.section{padding:108px 0;position:relative}
+.soft{background:var(--bg-soft)}
+.kicker{
+  display:inline-flex;align-items:center;gap:9px;
+  font:500 11px/1 var(--font-mono);letter-spacing:.10em;
+  text-transform:uppercase;color:var(--yellow-deep)
+}
+.kicker::before{content:"";width:20px;height:1px;background:currentColor}
+.title{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(42px,4.8vw,70px);line-height:.97;
+  letter-spacing:-.052em
+}
+.title em,.hero h1 em,.product-title em{
+  font-family:var(--font-serif);font-weight:400;font-style:italic;letter-spacing:-.015em
+}
+.copy{font-size:16px;line-height:1.72;color:var(--gray)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* brand */
+.dotmark{position:relative;width:34px;height:34px;flex:0 0 34px}
+.dotmark span{position:absolute;width:15px;height:15px;border-radius:50%}
+.dotmark span:nth-child(1){background:#4285F4;top:0;left:0}
+.dotmark span:nth-child(2){background:#EA4335;top:0;right:0}
+.dotmark span:nth-child(3){background:#FBBC05;bottom:0;left:0}
+.dotmark span:nth-child(4){background:#34A853;bottom:0;right:0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-name{font-size:21px;font-weight:700;letter-spacing:-.02em}
+.brand-name b{font-weight:900}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.90);
+  backdrop-filter:blur(16px);border-bottom:1px solid rgba(232,234,237,.92)
+}
+nav{
+  max-width:1360px;margin:0 auto;padding:15px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:24px
+}
+.navlinks{display:flex;align-items:center;gap:20px}
+.navlinks a{font-size:14px;font-weight:500;padding:7px 0;transition:.2s}
+.navlinks a:hover,.navlinks a.active{color:#B27C00}
+.navlinks a.has-dd::after{content:"▾";font-size:9px;margin-left:5px;color:#9AA0A6}
+.nav-cta{
+  border:0;border-radius:999px;background:var(--ink);color:#fff;
+  padding:11px 23px;font-size:14px;font-weight:500;cursor:pointer;transition:.2s
+}
+.nav-cta:hover{background:#B27C00;transform:translateY(-1px)}
+.menu-btn{display:none;background:none;border:0;font-size:22px;cursor:pointer}
+
+/* hero */
+.hero{padding:26px 24px 0;background:#fff}
+.hero-shell{
+  max-width:1312px;min-height:690px;margin:0 auto;
+  border-radius:0 0 var(--radius-xl) var(--radius-xl);
+  overflow:hidden;position:relative;color:#171717;
+  background:
+    radial-gradient(500px 320px at 78% 16%,rgba(255,225,120,.60),transparent 68%),
+    radial-gradient(440px 290px at 12% 74%,rgba(251,188,5,.20),transparent 68%),
+    linear-gradient(135deg,#FFFCF2 0%,#FFF8E4 52%,#FFFFFF 100%);
+  border:1px solid rgba(251,188,5,.12)
+}
+.hero-shell::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(110deg,rgba(255,255,255,.45),transparent 28%,transparent 74%,rgba(255,250,235,.7))
+}
+.hero-grid{
+  position:absolute;inset:0;opacity:.18;
+  background-image:
+    linear-gradient(rgba(251,188,5,.30) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(251,188,5,.30) 1px,transparent 1px);
+  background-size:110px 110px;
+  mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.2) 75%,transparent 100%)
+}
+.glow-wave{position:absolute;inset:0;overflow:hidden;opacity:.88}
+.hero-risers{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;opacity:.9}
+@media (prefers-reduced-motion:reduce){.hero-risers{display:none}}
+.glow-wave svg{width:100%;height:100%}
+.glow-wave .wv-a{animation:wave-drift 11s ease-in-out infinite alternate;transform-origin:50% 100%}
+.glow-wave .wv-b{animation:wave-drift-b 14s ease-in-out infinite alternate;transform-origin:50% 100%}
+.glow-wave .wv-c{animation:wave-drift-c 17s ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes wave-drift{from{transform:translate3d(-8px,3px,0) scaleY(.992)}to{transform:translate3d(9px,-4px,0) scaleY(1.01)}}
+@keyframes wave-drift-b{from{transform:translate3d(7px,-2px,0)}to{transform:translate3d(-9px,4px,0)}}
+@keyframes wave-drift-c{from{transform:translate3d(4px,2px,0) scaleY(1)}to{transform:translate3d(-6px,-2px,0) scaleY(1.012)}}
+@media (prefers-reduced-motion:reduce){.glow-wave .wv-a,.glow-wave .wv-b,.glow-wave .wv-c{animation:none}}
+.hero-node{
+  position:absolute;width:8px;height:8px;border-radius:50%;
+  background:#FBBC05;box-shadow:0 0 0 6px rgba(251,188,5,.16),0 0 22px 6px rgba(251,188,5,.28);
+  animation:nodePulse 2.8s ease-in-out infinite alternate
+}
+.hero-node.n1{left:13%;top:21%}.hero-node.n2{left:30%;top:36%;animation-delay:.6s}
+.hero-node.n3{left:56%;top:20%;animation-delay:1.1s}.hero-node.n4{right:15%;top:41%;animation-delay:.3s}
+.hero-node.n5{right:26%;bottom:19%;animation-delay:1.3s}
+@keyframes nodePulse{to{transform:scale(1.7);opacity:.65}}
+.hero-content{
+  position:relative;z-index:3;min-height:690px;padding:76px 80px;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center
+}
+.hero h1{
+  font-size:clamp(56px,6.5vw,94px);line-height:.9;letter-spacing:-.062em;font-weight:500
+}
+.hero h1 em{display:block;color:var(--yellow-em)}
+.hero-copy{max-width:570px;margin-top:30px;font-size:17px;line-height:1.72;color:#6B5200}
+.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{
+  border:0;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 22px;font-size:14px;font-weight:500;cursor:pointer;transition:.22s
+}
+.btn.dark{background:#121315;color:#fff}
+.btn.light{background:#fff;border:1px solid rgba(138,101,0,.18)}
+.btn.dark:hover,.btn.light:hover{transform:translateY(-2px)}
+.hero-visual{
+  background:rgba(255,255,255,.92);border:1px solid rgba(251,188,5,.16);
+  backdrop-filter:blur(14px);border-radius:32px;padding:28px;position:relative;
+  box-shadow:0 34px 82px -48px rgba(72,52,0,.34)
+}
+.hero-visual img{height:390px;width:100%;object-fit:contain}
+.hero-floating{
+  position:absolute;border-radius:18px;background:#fff;
+  box-shadow:0 18px 50px -30px rgba(32,33,36,.45);
+  padding:13px 15px;border:1px solid #F2E7B5;font-size:12px
+}
+.hero-floating strong{display:block;font-size:18px;margin-bottom:3px}
+.hero-floating.f1{left:-40px;top:54px}
+.hero-floating.f2{right:-28px;bottom:65px}
+.hero-mini{display:flex;gap:8px;margin-top:16px}
+.hero-mini span{flex:1;background:#FFF8D9;border-radius:13px;padding:11px;font-size:11px;color:#5A4400}
+
+/* Intro strip */
+.intro-strip{padding:70px 0;border-bottom:1px solid var(--border)}
+.intro-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:80px;align-items:start}
+.intro-grid .title{font-size:clamp(40px,4vw,58px)}
+.intro-copy{padding-top:11px}
+.intro-meta{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:32px
+}
+.meta-card{border-top:1px solid var(--border);padding-top:16px}
+.meta-card b{font-size:24px;font-weight:500;display:block}
+.meta-card span{font-size:11px;color:var(--gray);display:block;margin-top:5px}
+
+/* Product stage common */
+.products-stage{padding:100px 0 40px;background:#fff}
+.product-frame{
+  margin-bottom:26px;padding:22px;border-radius:34px;background:var(--yellow-soft);
+  position:relative;overflow:hidden
+}
+.product-inner{
+  min-height:560px;background:#fff;border-radius:24px;padding:58px;
+  position:relative;overflow:hidden;border:1px solid rgba(93,71,0,.08)
+}
+.product-kicker{font:500 10px var(--font-mono);text-transform:uppercase;letter-spacing:.10em;color:#8A6500}
+.product-title{font-size:clamp(39px,4.4vw,64px);line-height:.98;letter-spacing:-.05em;font-weight:500;margin-top:13px}
+.product-copy{font-size:14px;line-height:1.7;color:var(--gray);max-width:520px}
+.product-link{
+  display:inline-flex;align-items:center;gap:9px;border-bottom:1px solid #202124;
+  padding-bottom:5px;margin-top:23px;font-size:13px;font-weight:500
+}
+
+/* Google for Education — scanner/reference composition */
+.edu-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:46px;align-items:center;height:100%}
+.edu-copy .product-title{max-width:420px}
+.edu-copy .product-copy{margin-top:21px}
+.edu-stage{height:445px;position:relative;display:grid;place-items:center}
+.edu-stage::before{
+  content:"";position:absolute;width:360px;height:360px;border-radius:50%;
+  background:radial-gradient(circle,rgba(251,188,5,.28),transparent 68%);filter:blur(2px)
+}
+.edu-stage img{width:min(600px,94%);height:405px;object-fit:contain;position:relative;z-index:2}
+.info-chip{
+  position:absolute;z-index:4;background:rgba(255,255,255,.94);border:1px solid #ECE3C3;
+  box-shadow:0 18px 48px -28px rgba(32,33,36,.46);border-radius:17px;padding:13px 15px;width:190px
+}
+.info-chip span{font:500 9px var(--font-mono);text-transform:uppercase;color:#8A6500}
+.info-chip b{display:block;margin-top:6px;font-size:13px;font-weight:500}
+.info-chip small{display:block;color:var(--gray);font-size:10px;margin-top:4px;line-height:1.4}
+.edu-stage .c1{left:4%;top:42px}.edu-stage .c2{right:2%;top:160px}.edu-stage .c3{left:14%;bottom:22px}
+
+/* Gemini — Lucid-inspired big orb + stats */
+.gemini-inner{background:#151515;color:#fff}
+.gemini-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px;min-height:444px}
+.gemini-left{
+  border-radius:22px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:34px;
+  background:
+    radial-gradient(circle at 50% 42%,rgba(251,188,5,.88) 0 4%,rgba(251,188,5,.28) 5% 15%,transparent 32%),
+    radial-gradient(circle at 50% 40%,#3E3E3E 0 29%,#1C1C1C 30% 50%,#111 51%);
+}
+.gemini-left::after{
+  content:"";position:absolute;inset:-15%;
+  background-image:radial-gradient(rgba(251,188,5,.32) 1px,transparent 1px);
+  background-size:17px 17px;mask-image:radial-gradient(circle,#000,transparent 70%)
+}
+.gemini-left img{position:absolute;inset:0;margin:auto;width:75%;height:75%;object-fit:contain;z-index:1;filter:drop-shadow(0 0 25px rgba(251,188,5,.18))}
+.gemini-copy{position:relative;z-index:3;max-width:430px}
+.gemini-copy .product-kicker{color:#FFD95D}
+.gemini-copy .product-title{font-size:45px}
+.gemini-copy .product-copy{color:#C9C9C9;margin-top:14px}
+.gemini-copy .product-link{color:#fff;border-color:#fff}
+.gemini-right{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.1fr .9fr;gap:12px}
+.g-card{border-radius:22px;padding:24px;background:#F2F2F2;color:#171717;position:relative;overflow:hidden}
+.g-card.big{grid-column:1/-1;background:#FFF4BE;display:flex;align-items:flex-end}
+.g-card strong{font-size:46px;font-weight:400;letter-spacing:-.055em}
+.g-card p{font-size:11px;color:#676767;margin-top:5px;line-height:1.4}
+.g-card .badge{position:absolute;right:18px;top:18px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff}
+.g-card:nth-child(2){background:#E7E8EC}.g-card:nth-child(3){background:#F1E0E0}
+
+/* Chrome Upgrade — bento info system */
+.chrome-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:center}
+.chrome-copy .product-copy{margin-top:20px}
+.chrome-visual{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr 1fr;gap:12px}
+.chrome-art{
+  grid-row:1/3;border-radius:23px;background:#FFF9E1;display:grid;place-items:center;padding:25px;position:relative;overflow:hidden
+}
+.chrome-art::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;box-shadow:0 0 70px 18px rgba(251,188,5,.24)}
+.chrome-art img{position:relative;z-index:2;width:100%;max-height:310px;object-fit:contain}
+.chrome-stat{border-radius:23px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.chrome-stat.dark{background:#111;color:#fff}.chrome-stat.yellow{background:var(--yellow);color:#1A1608}
+.chrome-stat strong{font-size:41px;font-weight:400;letter-spacing:-.05em}
+.chrome-stat span{font-size:11px;line-height:1.4;max-width:130px}
+.mini-spark{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center}
+
+/* Chromebooks — budget path/reference */
+.chromebook-inner{background:#FFFDF6}
+.book-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:35px}
+.book-head .product-copy{max-width:460px}
+.book-showcase{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.book-main{background:#F1F2F3;border-radius:24px;padding:28px;min-height:340px;position:relative}
+.book-main img{width:100%;height:275px;object-fit:contain}
+.book-main .label{position:absolute;left:26px;top:24px;font-size:13px;font-weight:500}
+.book-main .price{position:absolute;right:28px;top:21px;font-size:34px;font-weight:400;letter-spacing:-.04em}
+.book-main .price small{font-size:10px;color:var(--gray)}
+.book-side{display:grid;grid-template-columns:1fr;gap:12px}
+.book-feature{
+  border-radius:22px;padding:25px;background:#fff;border:1px solid var(--border);
+  display:flex;justify-content:space-between;align-items:center;gap:20px
+}
+.book-feature strong{font-size:23px;font-weight:500;letter-spacing:-.03em}
+.book-feature span{display:block;font-size:11px;color:var(--gray);margin-top:6px}
+.book-dot{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:var(--yellow-soft);display:grid;place-items:center;font-size:19px}
+
+/* Workspace — system strip */
+.workspace-inner{background:#FAFAFA}
+.workspace-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.workspace-copy .product-copy{margin-top:20px}
+.workspace-system{position:relative;min-height:385px;display:grid;place-items:center}
+.workspace-system::before{
+  content:"";position:absolute;width:330px;height:330px;border-radius:50%;
+  background:radial-gradient(circle,rgba(251,188,5,.27),rgba(251,188,5,.05) 55%,transparent 68%)
+}
+.workspace-system::after{
+  content:"";position:absolute;width:300px;height:300px;border:1px solid #E0C75E;border-radius:50%;opacity:.55
+}
+.workspace-system img{position:relative;z-index:3;width:92%;object-fit:contain}
+.w-chip{
+  position:absolute;z-index:4;background:#fff;border:1px solid var(--border);border-radius:15px;
+  padding:11px 13px;font-size:10px;box-shadow:var(--shadow)
+}
+.w-chip b{display:block;font-size:13px;margin-bottom:2px}
+.w1{top:34px;left:6%}.w2{right:1%;top:135px}.w3{left:20%;bottom:23px}
+
+/* Why choose — bento */
+.why-section{padding:110px 0;background:#F4F1E8}
+.why-head{text-align:center;max-width:720px;margin:0 auto 48px}
+.why-head .title{margin-top:18px}
+.why-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:210px 210px;gap:14px}
+.why-card{border-radius:24px;padding:26px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.why-card.black{background:#111;color:#fff;grid-row:1/3}
+.why-card.yellow{background:var(--yellow)}
+.why-card.white{background:#fff}
+.why-card.soft{background:#E4E5E8;grid-column:2/4}
+.why-card strong{font-size:36px;font-weight:400;letter-spacing:-.045em}
+.why-card h3{font-size:16px;font-weight:500}
+.why-card p{font-size:11px;line-height:1.5;max-width:270px;color:inherit;opacity:.66;margin-top:6px}
+.why-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);font-size:18px}
+.why-card.white .why-icon,.why-card.soft .why-icon{background:#FFF8DC;border:1px solid rgba(251,188,5,.34);box-shadow:0 0 0 4px rgba(251,188,5,.07),0 0 20px rgba(251,188,5,.30)}
+
+/* Who serve */
+.serve-section{padding:110px 0;background:#fff}
+.serve-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}
+.serve-head .copy{max-width:460px}
+.serve-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.serve-card{height:380px;border-radius:24px;overflow:hidden;position:relative;background:#ddd}
+.serve-card img{width:100%;height:100%;object-fit:cover;transition:.45s}
+.serve-card:hover img{transform:scale(1.035)}
+.serve-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,10,.74),transparent 55%)}
+.serve-label{position:absolute;z-index:2;left:20px;bottom:20px;color:#fff}
+.serve-label span{font:500 10px var(--font-mono);opacity:.72}
+.serve-label h3{font-size:18px;font-weight:500;margin-top:6px;max-width:210px}
+
+/* support timeline */
+.support-section{padding:110px 0;background:#F8F6EE}
+.support-shell{
+  border-radius:34px;background:#fff;padding:20px;display:grid;grid-template-columns:.95fr 1.05fr;gap:20px
+}
+.support-photo{border-radius:24px;overflow:hidden;min-height:530px;position:relative}
+.support-photo img{width:100%;height:100%;object-fit:cover}
+.support-photo::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(45,32,0,.38),transparent 55%)
+}
+.support-copy{padding:42px 36px 34px;display:flex;flex-direction:column}
+.support-copy .title{font-size:clamp(40px,4.3vw,61px);margin-top:17px}
+.support-copy .copy{margin-top:20px}
+.support-steps{margin-top:auto;padding-top:42px}
+.step{display:grid;grid-template-columns:42px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--border)}
+.step:first-child{border-top:1px solid #202124}
+.step-no{font:500 11px var(--font-mono);color:#8A6500}
+.step h3{font-size:15px;font-weight:500}
+.step p{font-size:11px;color:var(--gray);margin-top:5px;line-height:1.45}
+.step-line{height:1px;background:#202124;margin-top:30px;position:relative}
+.step-line i{position:absolute;width:9px;height:9px;border-radius:50%;background:#202124;top:50%;transform:translateY(-50%)}
+.step-line i:nth-child(1){left:0;background:var(--yellow);box-shadow:0 0 0 6px var(--yellow-soft)}
+.step-line i:nth-child(2){left:33%}.step-line i:nth-child(3){left:66%}.step-line i:nth-child(4){right:0}
+
+/* ecosystem CTA */
+.eco-section{padding:100px 24px;background:#fff}
+.eco-box{
+  max-width:1230px;margin:0 auto;min-height:465px;border-radius:36px;overflow:hidden;
+  background:
+    radial-gradient(460px 260px at 20% 30%,rgba(255,235,142,.72),transparent 68%),
+    radial-gradient(420px 260px at 78% 75%,rgba(251,188,5,.48),transparent 70%),
+    #F7C928;
+  display:grid;place-items:center;text-align:center;position:relative;padding:55px
+}
+.eco-box::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(68,52,0,.10) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(68,52,0,.10) 1px,transparent 1px);
+  background-size:90px 90px;opacity:.6
+}
+.eco-inner{position:relative;z-index:2}
+.eco-inner .title{font-size:clamp(48px,6.2vw,86px)}
+.eco-inner .copy{max-width:560px;margin:20px auto 28px;color:#4C3900}
+.eco-word{
+  margin-top:24px;font-size:clamp(90px,13vw,180px);line-height:.65;font-weight:800;
+  letter-spacing:-.08em;color:rgba(255,255,255,.28);text-transform:lowercase;
+  text-shadow:0 0 38px rgba(255,255,255,.26)
+}
+
+/* partners */
+.partners{padding:72px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.partners-head{text-align:center;margin-bottom:32px}
+.partner-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.partner{
+  height:92px;border:1px solid var(--border);border-radius:16px;
+  display:flex;align-items:center;justify-content:center;padding:18px;background:#fff
+}
+.partner img{max-height:42px;max-width:145px;object-fit:contain;filter:grayscale(1);opacity:.65;transition:.2s}
+.partner:hover img{filter:none;opacity:1}
+.partner.text{font-size:14px;font-weight:600;color:#73767B}
+
+/* pre-CTA stripe + CTA */
+.pre-cta{padding:0 24px}
+.join-card{
+  max-width:1040px;margin:0 auto;min-height:132px;
+  border-radius:var(--radius-xl);overflow:hidden;
+  background:linear-gradient(135deg,#FFF8E4 0%,#FFFCF2 55%,#FFFFFF 100%);
+  border:1px solid rgba(251,188,5,.20);
+  position:relative;color:var(--ink);padding:26px 56px;display:flex;justify-content:space-between;align-items:center;gap:32px;
+  animation:stripe-glow 6.5s ease-in-out infinite alternate
+}
+.join-card::after{
+  content:"";position:absolute;top:0;bottom:0;width:38%;
+  background:linear-gradient(100deg,transparent,rgba(251,188,5,.16),transparent);
+  animation:stripe-sweep 7s ease-in-out infinite;pointer-events:none
+}
+@keyframes stripe-sweep{0%{left:-40%}55%{left:102%}100%{left:102%}}
+@media (prefers-reduced-motion:reduce){.join-card::after{animation:none;opacity:0}}
+.join-card h3{font-size:24px;font-weight:500;letter-spacing:-.03em}
+.join-card p{color:var(--gray);font-size:14px;margin-top:8px}
+@keyframes stripe-glow{
+  from{box-shadow:0 26px 60px -34px rgba(120,88,0,.30), inset 0 0 60px rgba(251,188,5,.06)}
+  to{box-shadow:0 30px 72px -34px rgba(120,88,0,.54), inset 0 0 96px rgba(251,188,5,.18)}
+}
+@media (prefers-reduced-motion:reduce){.join-card{animation:none}}
+
+/* CTA — v16 About panel, shared across all pages */
+.cta-section{padding:96px 24px;background:#fff}
+.cta-box{
+  max-width:1230px;margin:0 auto;border-radius:var(--radius-xl);
+  min-height:330px;background:
+    radial-gradient(450px 240px at 75% 10%,rgba(251,188,5,.55),transparent 65%),
+    linear-gradient(135deg,#3A2D06 0%,#4A3A08 45%,#6E5710 100%);
+  color:#fff;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:55px 24px
+}
+.cta-box::before{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:86px 86px;
+  filter:drop-shadow(0 0 18px rgba(251,188,5,.07))
+}
+.cta-box .content{position:relative;z-index:2;max-width:700px}
+.cta-box .section-title{font-size:clamp(42px,5vw,68px)}
+.cta-box .section-title em{font-family:var(--font-serif);font-weight:400;font-style:italic;color:#FCE8A3}
+.cta-box p{color:#EBDFB4;max-width:540px;margin:22px auto 28px;line-height:1.65}
+.cta-box .cta-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn.white{background:#fff;color:#4A3A08}
+.btn.white:hover{transform:translateY(-2px)}
+.btn.ghost-light{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.20);color:#fff}
+.cta-float{position:absolute;right:56px;bottom:48px;width:140px;height:140px;border-radius:50%;border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 0 0 14px rgba(255,255,255,.04)}
+
+/* footer */
+/* footer — About panel, shared across all pages except Home */
+footer{background:#161719;color:#E8EAED;padding:76px 0 30px}
+.footer-top{display:grid;grid-template-columns:1.4fr .8fr .8fr .8fr 1.2fr;gap:32px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .brand-name{color:#fff}
+.footer-brand p{color:#9AA0A6;font-size:14px;margin:18px 0 22px;max-width:270px;line-height:1.65}
+.social-row{display:flex;gap:10px}
+.social-row a{width:36px;height:36px;border:1px solid rgba(255,255,255,.14);border-radius:50%;display:grid;place-items:center;font-size:12px}
+.social-row a:hover{background:#4285F4;border-color:#4285F4}
+.footer-col h5,.footer-newsletter h5{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#9AA0A6;margin-bottom:20px}
+.footer-col ul{display:grid;gap:0}
+.footer-col li{margin-bottom:13px;font-size:14px;color:#D5D8DC}
+.footer-col a:hover{color:#4285F4}
+.footer-newsletter{background:rgba(255,255,255,.05);padding:22px;border-radius:18px}
+.footer-newsletter p{font-size:12px;color:#9AA0A6;line-height:1.55}
+.footer-newsletter form{display:flex;gap:8px;margin-top:14px}
+.footer-newsletter input{min-width:0;flex:1;height:auto;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;padding:11px 12px;outline:none}
+.footer-newsletter input::placeholder{color:#9AA0A6}
+.footer-newsletter button{height:auto;border:0;border-radius:10px;padding:11px 15px;font-size:12px;font-weight:600;cursor:pointer;background:#fff;color:#161719}
+.footer-bottom{display:flex;justify-content:space-between;gap:24px;padding-top:26px;border-top:0;color:#8A9096;font-size:12px}
+
+
+/* responsive */
+@media(max-width:1080px){
+  .navlinks{display:none}.menu-btn{display:block}.nav-cta{margin-left:auto}
+  .hero-content{padding:65px 48px;grid-template-columns:1fr}
+  .hero-visual{max-width:700px}.hero-shell,.hero-content{min-height:auto}
+  .intro-grid,.edu-layout,.chrome-grid,.workspace-layout,.support-shell{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .why-card.black{grid-row:auto}.why-card.soft{grid-column:1/3}
+  .serve-grid{grid-template-columns:repeat(2,1fr)}
+  .partner-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-top{grid-template-columns:1.4fr 1fr 1fr}.footer-newsletter{grid-column:1/-1}
+}
+@media(max-width:760px){
+  .wrap{padding:0 18px}.section{padding:78px 0}.hero{padding:14px 12px 0}
+  .join-card{flex-direction:column;align-items:flex-start;padding:28px 24px}
+  .cta-box{padding:44px 20px 84px}
+  .hero-content{padding:54px 25px}.hero h1{font-size:54px}
+  .hero-floating.f1{left:8px}.hero-floating.f2{right:8px}
+  .intro-grid{gap:32px}.intro-meta{grid-template-columns:1fr}
+  .product-frame{padding:10px;border-radius:25px}.product-inner{padding:34px 22px;min-height:auto}
+  .edu-stage{height:390px}.info-chip{width:158px;padding:10px}
+  .gemini-layout{grid-template-columns:1fr}.gemini-left{min-height:420px}.gemini-right{min-height:330px}
+  .chrome-visual,.book-showcase{grid-template-columns:1fr}.chrome-art{grid-row:auto}
+  .book-head,.serve-head{display:block}.book-head .product-copy,.serve-head .copy{margin-top:18px}
+  .why-grid{grid-template-columns:1fr}.why-card.soft{grid-column:auto}
+  .serve-grid{grid-template-columns:1fr 1fr}.serve-card{height:330px}
+  .support-copy{padding:30px 18px}.support-photo{min-height:390px}
+  .partner-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-top{grid-template-columns:1fr 1fr}.footer-brand,.footer-newsletter{grid-column:1/-1}
+  .footer-bottom{flex-direction:column}
+}
+@media(max-width:470px){
+  nav{padding:13px 15px}.brand-name{font-size:18px}.nav-cta{display:none}
+  .dotmark{width:30px;height:30px;flex-basis:30px}.dotmark span{width:13px;height:13px}
+  .hero h1{font-size:47px}.hero-copy{font-size:15px}
+  .hero-visual img{height:300px}.hero-floating{display:none}
+  .gemini-right{grid-template-columns:1fr}.g-card.big{grid-column:auto}
+  .serve-grid{grid-template-columns:1fr}.serve-card{height:390px}
+  .partner-grid{grid-template-columns:1fr 1fr}
+  .eco-box{padding:45px 20px}.eco-word{font-size:76px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* =========================================================
+   v15 COLOR CORRECTION
+   Google Yellow is an accent, never a flood.
+   Body cards remain white / soft white.
+   No black-vs-yellow card contrast.
+   Navigation remains consistent with the rest of the site.
+   ========================================================= */
+
+:root{
+  --yellow:#FBBC05;              /* exact Google Yellow */
+  --yellow-soft:rgba(251,188,5,.10);
+  --yellow-glow:rgba(251,188,5,.24);
+  --yellow-line:rgba(251,188,5,.42);
+}
+
+/* Navigation stays neutral across page themes */
+.navlinks a,
+.navlinks a.active{color:var(--ink)}
+.navlinks a:hover{color:#4285F4}
+.navlinks a.active{
+  position:relative;
+}
+.navlinks a.active::before{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:0;
+  height:2px;border-radius:3px;
+  background:#4285F4;
+}
+
+/* Hero: mostly white, exact Google-yellow light + lines only */
+.hero-shell{
+  color:var(--ink);
+  background:
+    radial-gradient(520px 360px at 78% 27%, rgba(251,188,5,.17), transparent 70%),
+    radial-gradient(430px 300px at 16% 78%, rgba(251,188,5,.10), transparent 72%),
+    #FFFFFF;
+  border:1px solid rgba(32,33,36,.08);
+  box-shadow:0 30px 90px -68px rgba(251,188,5,.70);
+}
+.hero-shell::after{
+  background:linear-gradient(110deg,rgba(255,255,255,.55),transparent 26%,transparent 75%,rgba(251,188,5,.05));
+}
+.hero-grid{
+  opacity:.16;
+  background-image:
+    linear-gradient(rgba(251,188,5,.30) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(251,188,5,.30) 1px,transparent 1px);
+}
+.hero-node{
+  background:#FBBC05;
+  box-shadow:
+    0 0 7px 2px rgba(251,188,5,.55),
+    0 0 26px 9px rgba(251,188,5,.20);
+}
+.hero h1 em{
+  color:var(--ink);
+  text-shadow:0 0 26px rgba(251,188,5,.22);
+}
+.hero-copy{color:var(--gray)}
+.hero .kicker{color:var(--gray)}
+.hero-visual{
+  background:rgba(255,255,255,.84);
+  border:1px solid rgba(251,188,5,.24);
+  box-shadow:0 25px 75px -55px rgba(251,188,5,.80);
+}
+.hero-floating{
+  border-color:rgba(251,188,5,.25);
+  box-shadow:0 18px 48px -34px rgba(251,188,5,.80);
+}
+.hero-mini span{
+  background:#fff;
+  border:1px solid rgba(251,188,5,.22);
+  color:var(--gray);
+}
+
+/* Buttons inside page body: white + Google-yellow line/glow */
+.btn.dark,
+.btn.light,
+.btn.outline-yellow{
+  background:#fff;
+  color:var(--ink);
+  border:1px solid rgba(251,188,5,.62);
+  box-shadow:0 10px 34px -26px rgba(251,188,5,.85);
+}
+.btn.dark:hover,
+.btn.light:hover,
+.btn.outline-yellow:hover{
+  background:rgba(251,188,5,.08);
+  border-color:#FBBC05;
+  transform:translateY(-2px);
+}
+
+/* Product section surrounds: white with one subtle Google-yellow edge */
+.product-frame{
+  background:#fff;
+  border:1px solid rgba(251,188,5,.24);
+  box-shadow:0 24px 75px -60px rgba(251,188,5,.75);
+}
+.product-inner{
+  background:#fff;
+  border-color:rgba(32,33,36,.07);
+}
+.product-kicker,
+.kicker{color:var(--gray)}
+.product-link{
+  border-color:rgba(32,33,36,.38);
+}
+.product-link:hover{color:#8A6100}
+
+/* Google for Education chips */
+.edu-stage::before{
+  background:radial-gradient(circle,rgba(251,188,5,.14),transparent 70%);
+}
+.info-chip{
+  border-color:rgba(251,188,5,.21);
+  box-shadow:0 18px 48px -34px rgba(251,188,5,.72);
+}
+.info-chip span{color:#8A6100}
+
+/* Gemini: remove black panel + miscellaneous palette entirely */
+.gemini-inner{
+  background:#fff;
+  color:var(--ink);
+}
+.gemini-left{
+  border:1px solid rgba(251,188,5,.20);
+  background:
+    radial-gradient(circle at 50% 42%,rgba(251,188,5,.24) 0 7%,rgba(251,188,5,.10) 8% 24%,transparent 46%),
+    #FFFDF7;
+}
+.gemini-left::after{
+  background-image:radial-gradient(rgba(251,188,5,.24) 1px,transparent 1px);
+}
+.gemini-copy .product-kicker{color:var(--gray)}
+.gemini-copy .product-copy{color:var(--gray)}
+.gemini-copy .product-link{color:var(--ink);border-color:rgba(32,33,36,.38)}
+.g-card,
+.g-card.big,
+.g-card:nth-child(2),
+.g-card:nth-child(3){
+  color:var(--ink);
+  background:#fff;
+  border:1px solid rgba(251,188,5,.22);
+  box-shadow:0 18px 48px -40px rgba(251,188,5,.80);
+}
+.g-card.big{
+  background:
+    radial-gradient(circle at 80% 20%,rgba(251,188,5,.13),transparent 45%),
+    #fff;
+}
+.g-card p{color:var(--gray)}
+.g-card .badge{
+  background:#fff;
+  color:#A97700;
+  border:1px solid rgba(251,188,5,.24);
+}
+
+/* Chrome Upgrade: both stat cards are white, connected by one accent */
+.chrome-art{
+  background:
+    radial-gradient(circle at 50% 45%,rgba(251,188,5,.13),transparent 68%),
+    #fff;
+  border:1px solid rgba(251,188,5,.20);
+}
+.chrome-art::after{
+  box-shadow:0 0 68px 12px rgba(251,188,5,.14);
+}
+.chrome-stat,
+.chrome-stat.dark,
+.chrome-stat.yellow{
+  background:#fff;
+  color:var(--ink);
+  border:1px solid rgba(251,188,5,.25);
+  box-shadow:0 16px 42px -38px rgba(251,188,5,.85);
+}
+.chrome-stat span{color:var(--gray)}
+.mini-spark{
+  background:#fff;
+  border:1px solid rgba(251,188,5,.42);
+  color:#A97700;
+  box-shadow:0 0 22px -10px rgba(251,188,5,.85);
+}
+
+/* Chromebooks: no colored icon blocks, no embedded 3-color artwork */
+.chromebook-inner{background:#fff}
+.book-main{
+  background:
+    radial-gradient(circle at 50% 40%,rgba(251,188,5,.09),transparent 58%),
+    #fff;
+  border:1px solid rgba(251,188,5,.20);
+}
+.chromebook-device{
+  width:100%;
+  height:275px;
+  display:grid;
+  place-items:center;
+  position:relative;
+}
+.device-screen{
+  width:min(88%,460px);
+  height:205px;
+  background:#fff;
+  border:2px solid #C7CBD1;
+  border-radius:14px 14px 7px 7px;
+  position:relative;
+  box-shadow:0 28px 50px -42px rgba(32,33,36,.42),0 0 36px -22px rgba(251,188,5,.85);
+  overflow:hidden;
+}
+.device-screen::before{
+  content:"";
+  position:absolute;inset:18px;
+  border-radius:8px;
+  background:
+    radial-gradient(circle at 78% 24%,rgba(251,188,5,.18),transparent 28%),
+    linear-gradient(145deg,#fff,#FAFAFA);
+}
+.device-mark{
+  position:absolute;left:34px;bottom:28px;
+  font-size:13px;color:#5F6368;letter-spacing:.01em
+}
+.chrome-line{
+  position:absolute;z-index:2;height:1.5px;background:#FBBC05;
+  box-shadow:0 0 8px 1px rgba(251,188,5,.30);
+  transform-origin:left center
+}
+.chrome-line.one{left:36px;top:67px;width:210px;transform:rotate(-7deg)}
+.chrome-line.two{left:36px;top:103px;width:270px;transform:rotate(5deg)}
+.chrome-line.three{left:36px;top:139px;width:160px;transform:rotate(-3deg)}
+.device-base{
+  width:min(96%,510px);height:14px;margin-top:-58px;
+  border:1px solid #D7D9DD;border-top:0;border-radius:0 0 50% 50%;
+  background:#F4F5F6;box-shadow:0 16px 30px -24px rgba(32,33,36,.40);
+}
+.book-feature{
+  background:#fff;
+  border:1px solid rgba(251,188,5,.18);
+  box-shadow:none;
+}
+.book-dot{
+  background:#fff;
+  border:1px solid rgba(251,188,5,.35);
+  color:#A97700;
+  box-shadow:0 0 24px -12px rgba(251,188,5,.75);
+}
+.book-dot svg{
+  width:23px;height:23px;
+  fill:none;stroke:#A97700;stroke-width:1.35;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+
+/* Workspace: white system with light yellow signal only */
+.workspace-inner{background:#fff}
+.workspace-system::before{
+  background:radial-gradient(circle,rgba(251,188,5,.13),rgba(251,188,5,.03) 56%,transparent 70%);
+}
+.workspace-system::after{border-color:rgba(251,188,5,.35)}
+.w-chip{
+  border-color:rgba(251,188,5,.20);
+  box-shadow:0 18px 44px -36px rgba(251,188,5,.80);
+}
+
+/* Why choose us: eliminate black/yellow contrast blocks */
+.why-section{
+  background:#FAFAFA;
+}
+.why-card,
+.why-card.black,
+.why-card.yellow,
+.why-card.white,
+.why-card.soft{
+  background:#fff;
+  color:var(--ink);
+  border:1px solid rgba(32,33,36,.08);
+  box-shadow:0 18px 55px -46px rgba(251,188,5,.70);
+}
+.why-card.black{
+  grid-row:1/3;
+  background:
+    radial-gradient(circle at 76% 15%,rgba(251,188,5,.11),transparent 37%),
+    #fff;
+}
+.why-card.yellow{
+  background:
+    radial-gradient(circle at 80% 15%,rgba(251,188,5,.10),transparent 42%),
+    #fff;
+}
+.why-card.soft{background:#fff}
+.why-card p{color:var(--gray);opacity:1}
+.why-icon,
+.why-card.white .why-icon,
+.why-card.soft .why-icon{
+  background:#fff;
+  color:#9A6C00;
+  border:1px solid rgba(251,188,5,.36);
+  box-shadow:0 0 24px -13px rgba(251,188,5,.75);
+}
+
+/* Who we serve remains photographic and neutral */
+.serve-section{background:#fff}
+
+/* Support: neutral page surface, accent line only */
+.support-section{background:#FAFAFA}
+.support-shell{
+  background:#fff;
+  border:1px solid rgba(251,188,5,.16);
+  box-shadow:0 24px 70px -58px rgba(251,188,5,.68);
+}
+.step:first-child{border-top-color:rgba(32,33,36,.35)}
+.step-line{background:rgba(32,33,36,.24)}
+.step-line i{background:#fff;border:1px solid rgba(251,188,5,.48)}
+.step-line i:nth-child(1){
+  background:#FBBC05;
+  box-shadow:0 0 0 5px rgba(251,188,5,.11),0 0 20px 3px rgba(251,188,5,.20)
+}
+
+/* Final ecosystem block: white canvas with restrained Google-yellow aura */
+.eco-box{
+  background:
+    radial-gradient(500px 300px at 20% 30%,rgba(251,188,5,.15),transparent 68%),
+    radial-gradient(420px 260px at 78% 76%,rgba(251,188,5,.10),transparent 70%),
+    #fff;
+  border:1px solid rgba(251,188,5,.22);
+  box-shadow:0 28px 80px -62px rgba(251,188,5,.85);
+}
+.eco-box::before{
+  background-image:
+    linear-gradient(rgba(251,188,5,.11) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(251,188,5,.11) 1px,transparent 1px);
+}
+.eco-inner .copy{color:var(--gray)}
+.eco-word{
+  color:rgba(251,188,5,.10);
+  text-shadow:0 0 30px rgba(251,188,5,.12)
+}
+
+/* Partner strip stays neutral */
+.partner{
+  background:#fff;
+  border-color:var(--border);
+}
+
+/* Footer remains identical to the established Home/About design */
+
+
+/* =========================================================
+   v16 PRISTINE REFINEMENT
+   - Google for Education section gets a connected tools infographic
+   - Gemini section gets separate picture + writing
+   - Chromebook section uses real laptop photography
+   - Why Choose Us icons match headings
+   - All icons use Google Yellow glow, never brown
+   ========================================================= */
+
+.book-dot,
+.gp-icon,
+.why-icon,
+.mini-spark,
+.gemini-overlay-icon{
+  color:#FBBC05 !important;
+  border-color:rgba(251,188,5,.45) !important;
+}
+.book-dot svg,
+.why-icon svg{
+  stroke:#FBBC05 !important;
+}
+.why-icon,
+.book-dot,
+.gp-icon,
+.mini-spark,
+.gemini-overlay-icon{
+  box-shadow:0 0 22px -10px rgba(251,188,5,.85) !important;
+}
+
+/* ---------- 1) Google for Education infographic ---------- */
+.edu-layout-graph{
+  grid-template-columns:.72fr 1.28fr;
+}
+.edu-graph{
+  min-height:450px;
+  display:grid;
+  place-items:center;
+}
+.graph-canvas{
+  width:100%;
+  height:430px;
+  position:relative;
+  border-radius:28px;
+  background:
+    linear-gradient(rgba(32,33,36,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(32,33,36,.045) 1px, transparent 1px),
+    #fff;
+  background-size:24px 24px,24px 24px,auto;
+  border:1px solid rgba(251,188,5,.16);
+  box-shadow:0 24px 70px -58px rgba(251,188,5,.75);
+  overflow:hidden;
+}
+.graph-lines{
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  z-index:1;
+}
+.graph-lines line{
+  stroke:rgba(32,33,36,.30);
+  stroke-width:2.2;
+}
+.g-node{
+  position:absolute;
+  width:92px; height:92px;
+  display:grid; place-items:center;
+  text-align:center;
+  border-radius:50%;
+  color:#fff;
+  font-size:12px;
+  line-height:1.2;
+  padding:10px;
+  z-index:2;
+  box-shadow:0 10px 28px -18px rgba(32,33,36,.4);
+}
+.g-node.center{
+  width:118px;height:118px;
+  left:50%;top:50%;
+  transform:translate(-50%,-50%);
+  background:#5F6368;
+  font-weight:500;
+}
+.g-node.blue{background:#4285F4}
+.g-node.red{background:#EA4335}
+.g-node.yellow{background:#FBBC05;color:#202124}
+.g-node.green{background:#34A853}
+.g-node.a1{left:64px;top:46px}
+.g-node.a2{left:150px;top:28px}
+.g-node.a3{left:510px;top:30px}
+.g-node.a4{left:596px;top:108px}
+.g-node.a5{left:44px;top:178px}
+.g-node.a6{left:124px;top:286px}
+.g-node.a7{left:426px;top:64px}
+.g-node.a8{left:462px;top:340px}
+.g-node.a9{left:48px;top:284px}
+.g-node.a10{left:220px;top:332px}
+.g-node.a11{left:556px;top:300px}
+.g-node.a12{left:630px;top:210px}
+
+/* ---------- 2) Gemini refined layout ---------- */
+.gemini-v2{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:26px;
+  align-items:stretch;
+}
+.gemini-photo{
+  display:flex;
+  align-items:center;
+}
+.gemini-photo-shell{
+  position:relative;
+  width:100%;
+  min-height:470px;
+  border-radius:28px;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 66% 38%,rgba(66,133,244,.15),transparent 24%),
+    radial-gradient(circle at 38% 26%,rgba(234,67,53,.10),transparent 25%),
+    radial-gradient(circle at 72% 70%,rgba(52,168,83,.12),transparent 24%),
+    radial-gradient(circle at 84% 24%,rgba(251,188,5,.18),transparent 23%),
+    #F8FBFF;
+  border:1px solid rgba(251,188,5,.18);
+}
+.gemini-photo-shell img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.gemini-halo{
+  position:absolute;
+  width:360px; height:360px;
+  left:50%; top:52%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  background:
+    radial-gradient(circle, rgba(66,133,244,.16) 0 32%, rgba(234,67,53,.10) 33% 46%, rgba(251,188,5,.12) 47% 62%, rgba(52,168,83,.10) 63% 78%, transparent 79%);
+  filter:blur(0.6px);
+  mix-blend-mode:screen;
+}
+.gemini-overlay-icon{
+  position:absolute;
+  width:42px;height:42px;border-radius:50%;
+  background:rgba(255,255,255,.86);
+  display:grid;place-items:center;
+  font-size:18px;
+  z-index:3;
+}
+.gemini-overlay-icon.gi1{right:36px;top:52px}
+.gemini-overlay-icon.gi2{left:40px;top:74px}
+.gemini-overlay-icon.gi3{right:70px;bottom:54px}
+
+.gemini-copy-box{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:8px 6px 8px 6px;
+}
+.gemini-copy-box .product-copy{
+  margin-top:18px;
+}
+.gemini-points{
+  display:grid;
+  gap:16px;
+  margin-top:30px;
+}
+.gemini-point{
+  display:grid;
+  grid-template-columns:48px 1fr;
+  gap:16px;
+  align-items:start;
+  padding:16px 0;
+  border-top:1px solid rgba(32,33,36,.09);
+}
+.gemini-point:first-child{
+  border-top:1px solid rgba(32,33,36,.18);
+}
+.gp-icon{
+  width:42px;height:42px;border-radius:50%;
+  display:grid;place-items:center;
+  background:#FFFBEA;
+  border:1px solid rgba(251,188,5,.34);
+  box-shadow:0 0 0 4px rgba(251,188,5,.07), 0 0 20px rgba(251,188,5,.30);
+  font-size:16px;
+}
+.gemini-point h3{
+  font-size:15px;
+  font-weight:500;
+}
+.gemini-point p{
+  font-size:12px;
+  color:var(--gray);
+  margin-top:5px;
+  line-height:1.55;
+}
+.gemini-copy-box .product-link{
+  margin-top:26px;
+  align-self:flex-start;
+}
+
+/* ---------- 3) Chromebook photo presentation ---------- */
+.book-showcase-v2{
+  grid-template-columns:1.12fr .88fr;
+}
+.book-photo-main{
+  background:
+    radial-gradient(circle at 70% 16%,rgba(251,188,5,.10),transparent 30%),
+    radial-gradient(circle at 20% 82%,rgba(251,188,5,.08),transparent 28%),
+    #fff;
+}
+.book-photo-main .price{
+  font-size:28px;
+  top:22px;
+}
+.book-laptop-stack{
+  height:310px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.laptop-hero{
+  max-width:96%;
+  max-height:280px;
+  object-fit:contain;
+  filter:drop-shadow(0 34px 34px rgba(32,33,36,.12));
+}
+.laptop-callout{
+  position:absolute;
+  background:#fff;
+  border:1px solid rgba(251,188,5,.22);
+  border-radius:16px;
+  padding:11px 13px;
+  box-shadow:0 20px 40px -30px rgba(251,188,5,.85);
+  min-width:146px;
+}
+.laptop-callout span{
+  display:block;
+  font:500 10px var(--font-mono);
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:#5F6368;
+}
+.laptop-callout b{
+  display:block;
+  margin-top:4px;
+  font-size:12px;
+  font-weight:500;
+  line-height:1.35;
+}
+.laptop-callout.lc1{left:10px;top:26px}
+.laptop-callout.lc2{right:10px;top:56px}
+.laptop-callout.lc3{left:58px;bottom:18px}
+
+/* ---------- 4) Better matched Why Choose Us icons ---------- */
+.why-icon{
+  width:46px;height:46px;
+  background:#FFFBEA !important;
+  border:1px solid rgba(251,188,5,.34);
+  box-shadow:0 0 0 4px rgba(251,188,5,.07), 0 0 20px rgba(251,188,5,.30);
+}
+.why-icon svg{
+  width:22px;height:22px;
+  fill:none;
+  filter:drop-shadow(0 0 4px rgba(224,152,0,.55));
+  stroke-width:1.55;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+/* ---------- 6) Remove remaining brown tendencies ---------- */
+.product-kicker,
+.kicker,
+.info-chip span,
+.w-chip b,
+.g-card .badge,
+.device-mark,
+.book-head .product-copy{
+  color:inherit;
+}
+.product-kicker{
+  color:#5F6368 !important;
+}
+.g-card .badge,
+.mini-spark{
+  color:#FBBC05 !important;
+}
+
+@media(max-width:1080px){
+  .edu-layout-graph,
+  .gemini-v2,
+  .book-showcase-v2{
+    grid-template-columns:1fr;
+  }
+  .gemini-photo-shell{
+    min-height:400px;
+  }
+}
+@media(max-width:760px){
+  .graph-canvas{
+    height:520px;
+  }
+  .g-node{
+    width:78px;height:78px;font-size:11px;
+  }
+  .g-node.center{width:104px;height:104px}
+  .g-node.a1{left:18px;top:28px}
+  .g-node.a2{left:106px;top:18px}
+  .g-node.a3{left:386px;top:16px}
+  .g-node.a4{left:430px;top:104px}
+  .g-node.a5{left:8px;top:168px}
+  .g-node.a6{left:94px;top:358px}
+  .g-node.a7{left:312px;top:90px}
+  .g-node.a8{left:292px;top:416px}
+  .g-node.a9{left:6px;top:306px}
+  .g-node.a10{left:176px;top:392px}
+  .g-node.a11{left:402px;top:330px}
+  .g-node.a12{left:422px;top:220px}
+  .laptop-callout{
+    position:static;
+    margin-top:10px;
+  }
+  .book-laptop-stack{
+    height:auto;
+    display:block;
+  }
+  .laptop-hero{
+    margin:0 auto;
+    max-height:220px;
+  }
+}
+
+
+/* =========================================================
+   v17 TARGETED PRODUCT-PAGE REFINEMENT
+   Requested changes only; all other v16 styling remains intact.
+   ========================================================= */
+
+/* Approved teaching-tools infographic asset */
+.edu-graph-image{
+  min-height:440px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:8px 0;
+}
+.edu-graph-image img{
+  width:100%;
+  max-width:760px;
+  height:auto;
+  max-height:500px;
+  object-fit:contain;
+  filter:drop-shadow(0 24px 38px rgba(32,33,36,.06));
+}
+
+/* User-supplied AI-learning image */
+.gemini-photo-shell{
+  background:#fff;
+}
+.gemini-photo-shell img{
+  object-fit:cover;
+  object-position:center;
+}
+/* The supplied image already contains its own visual system; keep overlays very subtle */
+.gemini-halo{
+  opacity:.16;
+}
+.gemini-overlay-icon{
+  opacity:.42;
+  transform:scale(.86);
+}
+
+/* User-supplied lightweight Chromebook image */
+.book-laptop-stack{
+  height:330px;
+}
+.laptop-hero{
+  width:100%;
+  max-width:720px;
+  max-height:310px;
+  object-fit:contain;
+  border-radius:18px;
+  filter:drop-shadow(0 28px 34px rgba(32,33,36,.10));
+}
+
+/* Creative fill for the existing Why Choose Us cards.
+   Card sizes, backgrounds, borders, icons and layout stay unchanged. */
+.why-card{
+  isolation:isolate;
+}
+.why-visual{
+  position:absolute;
+  pointer-events:none;
+  z-index:0;
+  opacity:.68;
+}
+.why-card > .why-icon,
+.why-card > div:last-child{
+  position:relative;
+  z-index:2;
+}
+
+/* Official partner — subtle connected ecosystem */
+.why-ecosystem{
+  width:150px;height:112px;
+  right:24px;top:25px;
+}
+.wv-core,.wv-dot{
+  position:absolute;border-radius:50%;
+  background:#fff;
+  border:1px solid rgba(251,188,5,.50);
+  box-shadow:0 0 20px -10px rgba(251,188,5,.75);
+}
+.wv-core{width:34px;height:34px;left:58px;top:38px}
+.wv-dot{width:18px;height:18px}
+.wv-dot.d1{left:8px;top:8px}
+.wv-dot.d2{right:5px;top:20px}
+.wv-dot.d3{right:18px;bottom:5px}
+.wv-line{
+  position:absolute;height:1px;background:rgba(251,188,5,.42);
+  transform-origin:left center;
+}
+.wv-line.l1{width:62px;left:22px;top:28px;transform:rotate(25deg)}
+.wv-line.l2{width:59px;left:81px;top:48px;transform:rotate(-19deg)}
+.wv-line.l3{width:54px;left:80px;top:60px;transform:rotate(38deg)}
+
+/* Bilingual — elegant language marker */
+.why-language{
+  right:23px;top:29px;
+  display:flex;align-items:center;gap:7px;
+  font:500 11px/1 var(--font-mono);
+  color:#FBBC05;
+}
+.why-language i{
+  display:block;width:28px;height:1px;
+  background:rgba(251,188,5,.45);
+}
+.why-language span{
+  padding:6px 8px;border:1px solid rgba(251,188,5,.32);
+  border-radius:999px;background:rgba(255,255,255,.72)
+}
+
+/* Nationwide — light city-network trace */
+.why-network{
+  width:150px;height:80px;
+  right:22px;top:20px;
+}
+.city{
+  position:absolute;
+  font:500 9px/1 var(--font-mono);
+  letter-spacing:.04em;
+  color:#8A6500;
+  background:#fff;
+  border:1px solid rgba(251,188,5,.34);
+  border-radius:999px;
+  padding:5px 7px;
+}
+.city.c1{left:4px;top:7px}
+.city.c2{left:61px;top:37px}
+.city.c3{right:0;bottom:3px}
+.route{
+  position:absolute;height:1px;
+  background:rgba(251,188,5,.42);
+  transform-origin:left center;
+}
+.route.r1{left:37px;top:28px;width:51px;transform:rotate(25deg)}
+.route.r2{left:89px;top:53px;width:43px;transform:rotate(12deg)}
+
+/* Trusted audiences — restrained audience pills */
+.why-trust{
+  right:25px;top:28px;
+  display:flex;gap:7px;align-items:center;
+}
+.why-trust span{
+  font:500 9px/1 var(--font-mono);
+  letter-spacing:.07em;
+  color:#8A6500;
+  padding:6px 8px;
+  border-radius:999px;
+  border:1px solid rgba(251,188,5,.33);
+  background:rgba(255,255,255,.76);
+}
+
+@media(max-width:1080px){
+  .edu-graph-image{min-height:360px}
+  .book-laptop-stack{height:300px}
+}
+@media(max-width:760px){
+  .edu-graph-image{min-height:300px}
+  .edu-graph-image img{max-height:360px}
+  .book-laptop-stack{height:auto}
+  .laptop-hero{max-height:260px}
+  .why-visual{opacity:.42}
+}
+
+
+/* =========================================================
+   v33 YELLOW CORRECTION — must sit last; the v15 block above
+   uses !important and was overriding the hero italic + icons.
+   ========================================================= */
+
+/* 1) Hero italic reads true Google Yellow (was forced to --ink) */
+.hero h1 em{
+  color:#FBBC05 !important;
+  text-shadow:0 1px 0 rgba(138,101,0,.28), 0 0 30px rgba(251,188,5,.30) !important;
+}
+
+/* 2) Icon chips: Google-yellow edge that actually separates from white */
+.why-icon,
+.gp-icon,
+.book-dot,
+.mini-spark,
+.gemini-overlay-icon{
+  background:#FFFBEA !important;
+  border:1.5px solid rgba(251,188,5,.85) !important;
+  box-shadow:0 0 0 4px rgba(251,188,5,.10),
+             0 8px 22px -8px rgba(251,188,5,.85) !important;
+}
+.why-icon svg,
+.gp-icon svg,
+.book-dot svg,
+.gemini-overlay-icon svg{
+  stroke:#F0A800 !important;
+  stroke-width:1.8 !important;
+  filter:drop-shadow(0 0 3px rgba(251,188,5,.55)) !important;
+}
+
+/* 3) "ecosystem" — same soft fill, but give the letters a defined edge */
+.eco-word{
+  color:rgba(251,188,5,.10) !important;
+  -webkit-text-stroke:2px rgba(251,188,5,.62);
+  text-stroke:2px rgba(251,188,5,.62);
+  paint-order:stroke fill;
+  text-shadow:0 0 26px rgba(251,188,5,.16) !important;
+}
+
+
+/* v49 — teaching-tools map with one-at-a-time subtle highlight */
+.tools-stage{position:relative;width:100%;max-width:760px;aspect-ratio:1253/952;margin:0 auto}
+.tools-stage img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain;filter:drop-shadow(0 24px 38px rgba(32,33,36,.06))}
+.tools-stage .halo{
+  position:absolute;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(.86);
+  opacity:0;pointer-events:none;
+  box-shadow:0 0 0 2.5px rgba(255,255,255,.95),0 0 0 5px rgba(var(--c),.55),0 0 34px 6px rgba(var(--c),.35);
+  transition:opacity .45s ease,transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.tools-stage .halo.lit{opacity:1;transform:translate(-50%,-50%) scale(1.06)}
+.tools-stage .halo.lit::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid rgba(var(--c),.45);animation:halo-ripple 1.6s ease-out forwards}
+@keyframes halo-ripple{from{transform:scale(.95);opacity:.9}to{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){.tools-stage .halo{display:none}}
+
+/* v50 — smaller map + corrected centre ring */
+.tools-stage{max-width:600px}
+.edu-layout-graph{grid-template-columns:.82fr 1.18fr!important}
+.tools-stage .ring-fix{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.tools-stage .halo{z-index:2}
+
+</style>
+</head>
+
+<body>
+<!-- Tech Valley Project Version: v22 | Products -->
+<header>
+  <nav>
+    <a href="techvalley-home-v53.html" class="brand" aria-label="Tech Valley home">
+      <div class="dotmark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="brand-name">Tech <b>Valley</b></div>
+    </a>
+    <div class="navlinks">
+      <a href="techvalley-home-v53.html">Home</a>
+      <a href="techvalley-about-v53.html" class="has-dd">About Us</a>
+      <a href="techvalley-products-v53.html" class="active has-dd">Products</a>
+      <a href="techvalley-programs-v53.html" class="has-dd">Programs</a>
+      <a href="techvalley-trainings-v53.html" class="has-dd">Trainings</a>
+      <a href="techvalley-consultation-v53.html">Consultation</a>
+      <a href="techvalley-research-v53.html">Research</a>
+      <a href="techvalley-press-v53.html" class="has-dd">Resources</a>
+    </div>
+    <button class="nav-cta">Contact Us</button>
+    <button class="menu-btn" aria-label="Open navigation">☰</button>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-shell">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <canvas class="hero-risers" aria-hidden="true"></canvas>
+      <div class="glow-wave" aria-hidden="true">
+        <svg viewBox="0 0 1300 700" preserveAspectRatio="none">
+          <defs>
+            <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <linearGradient id="waveGrad" x1="0" x2="1">
+              <stop offset="0" stop-color="#FBBC05" stop-opacity=".08"/>
+              <stop offset=".45" stop-color="#FBBC05" stop-opacity=".78"/>
+              <stop offset="1" stop-color="#FBBC05" stop-opacity=".12"/>
+            </linearGradient>
+          </defs>
+          <path class="wv-a" d="M-80 500 C140 360 255 620 465 460 S770 300 980 430 S1180 585 1390 390" fill="none" stroke="url(#waveGrad)" stroke-width="3" filter="url(#glow)"/>
+          <path class="wv-b" d="M-80 555 C160 425 300 620 505 500 S790 370 995 495 S1185 610 1390 445" fill="none" stroke="#FBBC05" stroke-opacity=".32" stroke-width="1.4"/>
+          <path class="wv-c" d="M0 520 L150 420 L300 500 L450 350 L600 420 L760 280 L920 355 L1080 240 L1280 365" fill="none" stroke="#FBBC05" stroke-opacity=".15" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <i class="hero-node n1"></i><i class="hero-node n2"></i><i class="hero-node n3"></i><i class="hero-node n4"></i><i class="hero-node n5"></i>
+
+      <div class="hero-content">
+        <div>
+          <div class="kicker" style="color:#5B4300">Tech Valley products</div>
+          <h1>Powering education &amp; work with <em>innovation.</em></h1>
+          <p class="hero-copy">
+            Advanced Google tools and technologies for educators, students and organizations across Pakistan —
+            designed to enhance learning, boost productivity and create future-ready environments.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn outline-yellow">Explore products ↓</a>
+            <a href="#support" class="btn light">Support &amp; training</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="https://techvalley.pk/wp-content/uploads/2025/05/Google-for-Education.png" alt="Google for Education illustration from Tech Valley">
+          <div class="hero-floating f1"><strong>05</strong>Core Google products</div>
+          <div class="hero-floating f2"><strong>01</strong>Local solution partner</div>
+          <div class="hero-mini">
+            <span>Education</span><span>AI</span><span>ChromeOS</span><span>Workspace</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Products -->
+  <section class="intro-strip">
+    <div class="wrap intro-grid reveal">
+      <div>
+        <div class="kicker">About products</div>
+        <h2 class="title" style="margin-top:18px">One portfolio.<br><em>Many possibilities.</em></h2>
+      </div>
+      <div class="intro-copy">
+        <p class="copy">
+          At Tech Valley, we bring advanced Google tools and technologies to educators, students,
+          and organizations across Pakistan. From smart devices to cloud-based platforms, our
+          products are designed to enhance learning, boost productivity, and create future-ready environments.
+        </p>
+        <div class="intro-meta">
+          <div class="meta-card"><b>Google</b><span>Education &amp; cloud ecosystem</span></div>
+          <div class="meta-card"><b>Pakistan</b><span>Localized deployment &amp; support</span></div>
+          <div class="meta-card"><b>End-to-end</b><span>Setup, training &amp; maintenance</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT SHOWCASES -->
+  <section class="products-stage" id="products">
+    <div class="wrap">
+
+      <!-- Google for Education -->
+      <article class="product-frame reveal">
+        <div class="product-inner">
+          <div class="edu-layout edu-layout-graph">
+            <div class="edu-copy">
+              <div class="product-kicker">01 / Google for Education</div>
+              <h2 class="product-title">Teaching tools built for <em>better learning.</em></h2>
+              <p class="product-copy">
+                Empowering educators and learners through a suite of collaborative tools designed to make
+                teaching and learning more effective, engaging, and secure. Tech Valley helps institutions
+                implement and optimize Google for Education solutions for classrooms of today and tomorrow.
+              </p>
+              <a class="product-link" href="https://techvalley.pk/google-for-education/">Explore Google for Education ↗</a>
+            </div>
+
+            <div class="edu-graph edu-graph-image">
+              <div class="tools-stage" id="toolsStage">
+                <img src="assets/teaching-tools-map.webp" alt="Online teaching tools map: Classroom, Communication, Collaboration, AI &amp; support and Assessment tools connected around Google for Education">
+                <svg class="ring-fix" viewBox="0 0 1253 952" aria-hidden="true"><circle cx="626" cy="472" r="120" fill="none" stroke="#EEF3FB" stroke-width="30"/><g fill="none" stroke-width="10" stroke-linecap="round"><path d="M511.0 445.6A118 118 0 0 1 572.3 366.9" stroke="#4285F4"/><path d="M669.6 362.4A118 118 0 0 1 738.0 434.9" stroke="#EA4335"/><path d="M739.2 438.7A118 118 0 0 1 724.3 537.3" stroke="#34A853"/><path d="M718.0 545.9A118 118 0 0 1 628.5 590.0" stroke="#2A9DB0"/><path d="M551.3 563.3A118 118 0 0 1 508.0 473.4" stroke="#FBBC05"/></g></svg>
+                <i class="halo" style="left:49.96%;top:49.58%;width:16.76%;--c:32,33,36" aria-hidden="true"></i><i class="halo" style="left:27.93%;top:27.00%;width:12.93%;--c:66,133,244" aria-hidden="true"></i><i class="halo" style="left:16.92%;top:14.39%;width:9.74%;--c:66,133,244" aria-hidden="true"></i><i class="halo" style="left:28.49%;top:8.82%;width:9.74%;--c:66,133,244" aria-hidden="true"></i><i class="halo" style="left:40.94%;top:18.38%;width:9.74%;--c:66,133,244" aria-hidden="true"></i><i class="halo" style="left:15.96%;top:31.51%;width:9.74%;--c:66,133,244" aria-hidden="true"></i><i class="halo" style="left:70.87%;top:23.63%;width:12.93%;--c:234,67,53" aria-hidden="true"></i><i class="halo" style="left:69.99%;top:8.09%;width:9.74%;--c:234,67,53" aria-hidden="true"></i><i class="halo" style="left:83.40%;top:15.76%;width:9.74%;--c:234,67,53" aria-hidden="true"></i><i class="halo" style="left:81.01%;top:32.77%;width:9.74%;--c:234,67,53" aria-hidden="true"></i><i class="halo" style="left:79.01%;top:55.36%;width:12.93%;--c:52,168,83" aria-hidden="true"></i><i class="halo" style="left:90.42%;top:43.91%;width:9.74%;--c:52,168,83" aria-hidden="true"></i><i class="halo" style="left:92.34%;top:58.51%;width:9.74%;--c:52,168,83" aria-hidden="true"></i><i class="halo" style="left:85.95%;top:71.22%;width:9.74%;--c:52,168,83" aria-hidden="true"></i><i class="halo" style="left:60.97%;top:78.99%;width:12.93%;--c:38,140,160" aria-hidden="true"></i><i class="halo" style="left:49.00%;top:83.51%;width:9.74%;--c:38,140,160" aria-hidden="true"></i><i class="halo" style="left:55.95%;top:92.65%;width:9.74%;--c:38,140,160" aria-hidden="true"></i><i class="halo" style="left:68.00%;top:92.65%;width:9.74%;--c:38,140,160" aria-hidden="true"></i><i class="halo" style="left:75.98%;top:84.24%;width:9.74%;--c:38,140,160" aria-hidden="true"></i><i class="halo" style="left:24.42%;top:65.76%;width:12.93%;--c:224,152,0" aria-hidden="true"></i><i class="halo" style="left:13.97%;top:50.63%;width:9.74%;--c:224,152,0" aria-hidden="true"></i><i class="halo" style="left:6.94%;top:63.87%;width:9.74%;--c:224,152,0" aria-hidden="true"></i><i class="halo" style="left:10.93%;top:78.78%;width:9.74%;--c:224,152,0" aria-hidden="true"></i><i class="halo" style="left:24.50%;top:84.03%;width:9.74%;--c:224,152,0" aria-hidden="true"></i><i class="halo" style="left:36.47%;top:75.63%;width:9.74%;--c:224,152,0" aria-hidden="true"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Gemini -->
+      <article class="product-frame reveal">
+        <div class="product-inner gemini-inner">
+          <div class="gemini-v2">
+            <div class="gemini-photo">
+              <div class="gemini-photo-shell">
+                <img src="assets/ai-learning-child.png" alt="Child using a tablet with a holographic AI learning globe and education technology icons">
+                <div class="gemini-overlay-icon gi1">✦</div>
+                <div class="gemini-overlay-icon gi2">◌</div>
+                <div class="gemini-overlay-icon gi3">⌘</div>
+                <div class="gemini-halo"></div>
+              </div>
+            </div>
+
+            <div class="gemini-copy-box">
+              <div class="product-kicker">02 / Gemini for Education</div>
+              <h2 class="product-title">AI that helps learning move <em>forward.</em></h2>
+              <p class="product-copy">
+                Google’s generative AI brings new possibilities to the classroom — enhancing productivity,
+                sparking creativity and simplifying tasks, with Tech Valley supporting safe and responsible adoption.
+              </p>
+
+              <div class="gemini-points">
+                <div class="gemini-point">
+                  <div class="gp-icon">✦</div>
+                  <div>
+                    <h3>Creative assistance</h3>
+                    <p>Support for brainstorming, summarizing, drafting and classroom ideation.</p>
+                  </div>
+                </div>
+                <div class="gemini-point">
+                  <div class="gp-icon">↗</div>
+                  <div>
+                    <h3>Student-friendly workflows</h3>
+                    <p>Helps learners interact with information, research and productivity tools more naturally.</p>
+                  </div>
+                </div>
+                <div class="gemini-point">
+                  <div class="gp-icon">◎</div>
+                  <div>
+                    <h3>Responsible adoption</h3>
+                    <p>Tech Valley supports safe implementation, practical use cases and institutional readiness.</p>
+                  </div>
+                </div>
+              </div>
+
+              <a class="product-link" href="https://techvalley.pk/gemini-for-education/">Explore Gemini for Education ↗</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chrome Education Upgrade -->
+      <article class="product-frame reveal">
+        <div class="product-inner">
+          <div class="chrome-grid">
+            <div class="chrome-copy">
+              <div class="product-kicker">03 / Chrome Education Upgrade</div>
+              <h2 class="product-title">Manage every device with <em>confidence.</em></h2>
+              <p class="product-copy">
+                Unlock the full potential of Chromebooks with Chrome Education Upgrade. With advanced security,
+                centralized device management, and 24/7 support, the upgrade helps IT admins and educators get
+                more from their devices while students enjoy seamless learning.
+              </p>
+              <a class="product-link" href="https://techvalley.pk/chrome-education-upgrade/">Explore Chrome Education Upgrade ↗</a>
+            </div>
+
+            <div class="chrome-visual">
+              <div class="chrome-art">
+                <img src="https://techvalley.pk/wp-content/uploads/2025/05/Chrome-Education-Upgrade-2-scaled.png" alt="Chrome Education Upgrade illustration from Tech Valley">
+              </div>
+              <div class="chrome-stat dark"><div class="mini-spark">⌁</div><div><strong>24/7</strong><span>support for admins and educators</span></div></div>
+              <div class="chrome-stat yellow"><div class="mini-spark">✓</div><div><strong>1</strong><span>centralized place to manage devices</span></div></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chromebooks -->
+      <article class="product-frame reveal">
+        <div class="product-inner chromebook-inner">
+          <div class="book-head">
+            <div>
+              <div class="product-kicker">04 / Chromebooks</div>
+              <h2 class="product-title">Lightweight. Secure.<br><em>Built for learning.</em></h2>
+            </div>
+            <p class="product-copy">
+              Chromebooks are the perfect learning companion. Whether in a classroom or at home,
+              Tech Valley offers Google-approved devices to support digital learning for every age and stage.
+            </p>
+          </div>
+          <div class="book-showcase book-showcase-v2">
+            <div class="book-main book-photo-main">
+              <span class="label">Google-approved classroom devices</span>
+              <span class="price">Chromebook<small> ecosystem</small></span>
+              <div class="book-laptop-stack">
+                <img src="assets/chromebook-lightweight.png" alt="Lightweight flip Chromebook shown open and folded with ChromeOS interface" class="laptop-hero">
+                <div class="laptop-callout lc1">
+                  <span>Fast startup</span>
+                  <b>Ready in seconds</b>
+                </div>
+                <div class="laptop-callout lc2">
+                  <span>Portable design</span>
+                  <b>Lightweight for classrooms</b>
+                </div>
+                <div class="laptop-callout lc3">
+                  <span>Cloud-first</span>
+                  <b>Google apps built in</b>
+                </div>
+              </div>
+              <a href="https://techvalley.pk/chromebooks/" class="btn outline-yellow" style="width:100%;margin-top:12px">Explore Chromebooks →</a>
+            </div>
+            <div class="book-side">
+              <div class="book-feature">
+                <div><strong>Cost saving</strong><span>Affordable devices designed for scalable learning.</span></div>
+                <div class="book-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5c0-2-1.8-3.5-4.5-3.5S7.5 5.3 7.5 7.4c0 4.1 9 2.1 9 6.7 0 2.3-1.9 3.9-4.7 3.9-2.9 0-4.8-1.5-4.8-3.8"/></svg></div>
+              </div>
+              <div class="book-feature">
+                <div><strong>Easy management</strong><span>Cloud-first administration for IT teams.</span></div>
+                <div class="book-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M8 20h8M12 16v4M8 10h8"/></svg></div>
+              </div>
+              <div class="book-feature">
+                <div><strong>Low e-waste</strong><span>Longer-use technology with a lighter footprint.</span></div>
+                <div class="book-dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7.5A7 7 0 0 1 18 9l2-1v5h-5l2-1.1A5 5 0 1 0 17 16"/><path d="M7 16.5A7 7 0 0 1 6 15l-2 1v-5h5l-2 1.1"/></svg></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Workspace -->
+      <article class="product-frame reveal">
+        <div class="product-inner workspace-inner">
+          <div class="workspace-layout">
+            <div class="workspace-copy">
+              <div class="product-kicker">05 / Google Workspace</div>
+              <h2 class="product-title">Work smarter,<br><em>together.</em></h2>
+              <p class="product-copy">
+                Google Workspace is a powerful suite of apps including Gmail, Docs, Sheets, Meet, and Drive.
+                Designed for seamless collaboration, Tech Valley helps businesses and institutions set up,
+                manage, and get the most from Workspace tools.
+              </p>
+              <a class="product-link" href="https://techvalley.pk/google-workspace/">Explore Google Workspace ↗</a>
+            </div>
+            <div class="workspace-system">
+              <img src="https://techvalley.pk/wp-content/uploads/2025/05/Google-Workspace-Icons-scaled.png" alt="Google Workspace application icons from Tech Valley">
+              <div class="w-chip w1"><b>Gmail</b>Communicate</div>
+              <div class="w-chip w2"><b>Meet</b>Collaborate</div>
+              <div class="w-chip w3"><b>Drive</b>Organize</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-section">
+    <div class="wrap">
+      <div class="why-head reveal">
+        <div class="kicker">Why choose us</div>
+        <h2 class="title">More than products.<br><em>A local technology partner.</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card black reveal">
+          <div class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9.5V18h12V9.5M4 8h16M12 4l8 4-8 4-8-4 8-4Z"/><path d="M16 13.5h2.5"/></svg></div>
+          <div class="why-visual why-ecosystem" aria-hidden="true">
+            <span class="wv-core"></span><span class="wv-dot d1"></span><span class="wv-dot d2"></span><span class="wv-dot d3"></span>
+            <i class="wv-line l1"></i><i class="wv-line l2"></i><i class="wv-line l3"></i>
+          </div>
+          <div><strong>Official</strong><h3>Google for Education &amp; Google Cloud partner in Pakistan</h3><p>Technology expertise backed by a proven partner ecosystem.</p></div>
+        </div>
+        <div class="why-card yellow reveal">
+          <div class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v10M8 8l4-4 4 4"/><path d="M5 19h14"/><path d="M8 16h8"/></svg></div>
+          <div class="why-visual why-language" aria-hidden="true">
+            <span>EN</span><i></i><span>اردو</span>
+          </div>
+          <div><h3>Bilingual support &amp; localized training</h3><p>Implementation and learning support adapted to local context.</p></div>
+        </div>
+        <div class="why-card white reveal">
+          <div class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M9 7h8v8"/><path d="M5 12v7h7"/></svg></div>
+          <div class="why-visual why-network" aria-hidden="true">
+            <span class="city c1">ISB</span><span class="city c2">LHR</span><span class="city c3">KHI</span>
+            <i class="route r1"></i><i class="route r2"></i>
+          </div>
+          <div><h3>Nationwide implementation experience</h3><p>From single institutions to large deployments across Pakistan.</p></div>
+        </div>
+        <div class="why-card soft reveal">
+          <div class="why-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 7 9 18l-5-5"/><path d="M14.5 7h3.5v3.5"/></svg></div>
+          <div class="why-visual why-trust" aria-hidden="true">
+            <span>EDU</span><span>GOV</span><span>BIZ</span>
+          </div>
+          <div><strong>Trusted</strong><h3>By schools, government and enterprises</h3><p>Education, public-sector and business environments supported through one integrated team.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who We Serve -->
+  <section class="serve-section">
+    <div class="wrap">
+      <div class="serve-head reveal">
+        <div>
+          <div class="kicker">Who we serve</div>
+          <h2 class="title" style="margin-top:18px">Built around the people<br><em>using the technology.</em></h2>
+        </div>
+        <p class="copy">From classrooms to public institutions and growing businesses, Tech Valley adapts the product ecosystem to the environment it needs to serve.</p>
+      </div>
+      <div class="serve-grid">
+        <article class="serve-card reveal">
+          <img src="https://techvalley.pk/wp-content/uploads/2025/06/Schools-Educational-Institutions-01.jpeg" alt="Schools and educational institutions">
+          <div class="serve-label"><span>01</span><h3>Schools &amp; Educational Institutions</h3></div>
+        </article>
+        <article class="serve-card reveal">
+          <img src="https://techvalley.pk/wp-content/uploads/2025/06/Teachers-Students.jpeg" alt="Academic teachers and students">
+          <div class="serve-label"><span>02</span><h3>Academic Teachers &amp; Students</h3></div>
+        </article>
+        <article class="serve-card reveal">
+          <img src="https://techvalley.pk/wp-content/uploads/2025/06/Government-Public-Sector.jpeg" alt="Government and public sector">
+          <div class="serve-label"><span>03</span><h3>Government &amp; Public Sector</h3></div>
+        </article>
+        <article class="serve-card reveal">
+          <img src="https://techvalley.pk/wp-content/uploads/2025/06/Gemini_Generated_Image_tjfxfatjfxfatjfx.jpg" alt="Private businesses and startups">
+          <div class="serve-label"><span>04</span><h3>Private Businesses &amp; Startups</h3></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support -->
+  <section class="support-section" id="support">
+    <div class="wrap">
+      <div class="support-shell reveal">
+        <div class="support-photo">
+          <img src="https://techvalley.pk/wp-content/uploads/2025/06/Gemini_Generated_Image_mo1dmvmo1dmvmo1d-1.jpg" alt="Tech Valley support and training session">
+        </div>
+        <div class="support-copy">
+          <div>
+            <div class="kicker">Support &amp; training services</div>
+            <h2 class="title">From setup to <em>everyday use.</em></h2>
+            <p class="copy">Tech Valley is positioned not just as a seller, but as a solution provider — helping teams adopt, manage and sustain the technology.</p>
+          </div>
+
+          <div class="support-steps">
+            <div class="step"><span class="step-no">01</span><div><h3>Onboarding &amp; Admin Training</h3><p>Getting institutions and administrators ready from day one.</p></div></div>
+            <div class="step"><span class="step-no">02</span><div><h3>Local Language Support</h3><p>Support that reflects local users and implementation realities.</p></div></div>
+            <div class="step"><span class="step-no">03</span><div><h3>Teacher Professional Development</h3><p>Building practical confidence with digital teaching tools.</p></div></div>
+            <div class="step"><span class="step-no">04</span><div><h3>Technical Support &amp; Maintenance</h3><p>Ongoing operational help after deployment.</p></div></div>
+            <div class="step-line" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="eco-section">
+    <div class="eco-box reveal">
+      <div class="eco-inner">
+        <div class="kicker" style="color:#594200;justify-content:center">Digital ecosystem</div>
+        <h2 class="title" style="margin-top:18px">Ready to transform your<br><em>digital ecosystem?</em></h2>
+        <p class="copy">Explore how Tech Valley products can elevate your impact in education, work and beyond.</p>
+        <a class="btn outline-yellow" href="#">Contact Us ↗</a>
+        <div class="eco-word">ecosystem</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="partners">
+    <div class="wrap">
+      <div class="partners-head reveal"><div class="kicker">Our partners</div></div>
+      <div class="partner-grid reveal">
+        <div class="partner"><img src="https://techvalley.pk/wp-content/uploads/2025/04/th__1_-removebg-preview.png" alt="Google"></div>
+        <div class="partner"><img src="https://techvalley.pk/wp-content/uploads/2025/05/Google-Cloud-Partner-e1654513702444.png" alt="Google Cloud Partner"></div>
+        <div class="partner text">Google for Education Partner</div>
+        <div class="partner"><img src="https://techvalley.pk/wp-content/uploads/2025/05/Chromebook-scaled.png" alt="Chromebook"></div>
+        <div class="partner"><img src="https://techvalley.pk/wp-content/uploads/2025/05/ChromeOS-scaled.jpg" alt="ChromeOS"></div>
+        <div class="partner"><img src="https://techvalley.pk/wp-content/uploads/2025/05/Meta_Platforms_Inc._logo.svg.png" alt="Meta"></div>
+        <div class="partner"><img src="https://techvalley.pk/wp-content/uploads/2025/05/Intel-Logo.png" alt="Intel"></div>
+        <div class="partner"><img src="https://techvalley.pk/wp-content/uploads/2025/05/Canva-for-Education-1-scaled.png" alt="Canva for Education"></div>
+        <div class="partner text">Google Workspace Partner</div>
+        <div class="partner text">Professional Development</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pre-cta">
+    <div class="join-card reveal">
+      <div>
+        <h3>Not sure which product fits your institution?</h3>
+        <p>Our team can help you scope devices, licensing and rollout.</p>
+      </div>
+      <a href="#support" class="btn outline-yellow">Talk to our team →</a>
+    </div>
+  </section>
+
+  <section class="cta-section" id="products-cta">
+    <div class="cta-box reveal">
+      <div class="content">
+        <div class="kicker" style="color:#FCE8A3;justify-content:center">Get in touch</div>
+        <h2 class="section-title" style="margin-top:18px">Bring the right technology to <em>your people.</em></h2>
+        <p>From Chromebooks to Workspace and Cloud — let’s build a setup that works for your classrooms and teams.</p>
+        <div class="cta-actions">
+          <a class="btn white" href="#">Contact Us</a>
+          <a class="btn ghost-light" href="#products">View Products</a>
+        </div>
+      </div>
+      <span class="cta-float" aria-hidden="true"></span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="dotmark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <div class="brand-name">Tech <b>Valley</b></div>
+        </div>
+        <p>Let’s connect and explore how Tech Valley can empower your vision for digital transformation.</p>
+        <div class="social-row"><a href="#">in</a><a href="#">f</a><a href="#">ig</a><a href="#">yt</a><a href="#">x</a></div>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="techvalley-home-v53.html">Home</a></li>
+          <li><a href="techvalley-about-v53.html">About Us</a></li>
+          <li><a href="techvalley-press-v53.html">Press Releases</a></li><li><a href="#">Contact Us</a></li><li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Offerings</h5>
+        <ul>
+          <li><a href="techvalley-products-v53.html">Products</a></li><li><a href="techvalley-programs-v53.html">Programs</a></li><li><a href="techvalley-trainings-v53.html">Trainings</a></li><li><a href="techvalley-consultation-v53.html">Consultation</a></li><li><a href="techvalley-research-v53.html">Research</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Location</h5>
+        <ul><li>17, Main Sahibzada Abdul Qayyum Rd</li><li>Sector I-8/3, Islamabad</li><li>+92 51 6126464</li></ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay updated</h5>
+        <p>Get news on products, programs and partnerships.</p>
+        <form><input type="email" placeholder="Enter your email" aria-label="Email address"><button type="button">Join</button></form>
+      </div>
+    </div>
+    <div class="footer-bottom"><div>© 2026 Tech Valley Pakistan. All rights reserved.</div><div>Privacy Policy · Terms of Service</div></div>
+  </div>
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}
+  })
+},{threshold:.10});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+const menu=document.querySelector('.menu-btn');
+const navlinks=document.querySelector('.navlinks');
+if(menu && navlinks){
+  menu.addEventListener('click',()=>{
+    const open=navlinks.dataset.open==='1';
+    navlinks.dataset.open=open?'0':'1';
+    if(!open){
+      navlinks.style.display='flex';
+      navlinks.style.position='absolute';
+      navlinks.style.top='64px';
+      navlinks.style.left='14px';
+      navlinks.style.right='14px';
+      navlinks.style.flexDirection='column';
+      navlinks.style.alignItems='stretch';
+      navlinks.style.padding='18px';
+      navlinks.style.background='#fff';
+      navlinks.style.border='1px solid #E8EAED';
+      navlinks.style.borderRadius='18px';
+      navlinks.style.boxShadow='0 20px 60px -35px rgba(0,0,0,.45)';
+    }else{
+      navlinks.removeAttribute('style');
+    }
+  });
+}
+</script>
+<script>
+/* Products hero — the background nodes shoot off along straight, right-angled tracks,
+   fade out partway up, and are replaced in the same slot by a fresh one. */
+(function(){
+  var c = document.querySelector('.hero-risers');
+  if(!c || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ctx = c.getContext('2d');
+  var MAIN = '224,152,0', SOFT = '251,188,5';
+  var LINE_A = 0.48, NODE_A = 0.86;
+  var W = 0, H = 0, dpr = 1;
+
+  /* fixed anchor slots — where the background nodes sit */
+  var SLOTS = [
+    {fx:.114, fy:.78}, {fx:.239, fy:.73}, {fx:.336, fy:.80},
+    {fx:.432, fy:.70}, {fx:.543, fy:.76}, {fx:.639, fy:.72},
+    {fx:.743, fy:.81}, {fx:.832, fy:.71}
+  ];
+  var slots = [];
+
+  function rand(a,b){ return a + Math.random()*(b-a); }
+
+  function resize(){
+    var r = c.parentElement.getBoundingClientRect();
+    W = r.width; H = r.height;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    c.width = W*dpr; c.height = H*dpr;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    slots = SLOTS.map(function(s, i){
+      return { fx:s.fx, fy:s.fy, phase:'wait', wait:rand(0, 2.6), path:null, d:0, speed:0, fade:0, soft:(i%3===0) };
+    });
+  }
+
+  /* straight vertical run upward, with right-angled jogs — no curves */
+  function buildPath(x, y){
+    var budget = y * rand(.55, .85);        // dies partway up, never reaches the top
+    var pts = [{x:x, y:y}], used = 0, guard = 0;
+    while(used < budget && guard++ < 10){
+      var run = Math.min(rand(70, 190), budget - used);
+      y -= run; pts.push({x:x, y:y}); used += run;
+      if(used < budget * .8 && Math.random() < .5){
+        var jog = rand(26, 78) * (Math.random() < .5 ? 1 : -1);
+        x = Math.max(10, Math.min(W-10, x + jog));
+        pts.push({x:x, y:y});
+        used += Math.abs(jog) * .5;
+      }
+    }
+    var segs = [], total = 0;
+    for(var i=1;i<pts.length;i++){
+      var dx=pts[i].x-pts[i-1].x, dy=pts[i].y-pts[i-1].y;
+      var len=Math.sqrt(dx*dx+dy*dy);
+      segs.push({a:pts[i-1], b:pts[i], len:len}); total+=len;
+    }
+    return {segs:segs, total:total};
+  }
+
+  function pointAt(p, dist){
+    var acc=0;
+    for(var i=0;i<p.segs.length;i++){
+      var s=p.segs[i];
+      if(acc+s.len>=dist){
+        var k=(dist-acc)/s.len;
+        return {x:s.a.x+(s.b.x-s.a.x)*k, y:s.a.y+(s.b.y-s.a.y)*k, i:i};
+      }
+      acc+=s.len;
+    }
+    var L=p.segs[p.segs.length-1];
+    return {x:L.b.x, y:L.b.y, i:p.segs.length-1};
+  }
+
+  var prev = 0;
+  function frame(now){
+    requestAnimationFrame(frame);
+    if(!prev) prev = now;
+    var dt = Math.min((now-prev)/1000, .05); prev = now;
+    ctx.clearRect(0,0,W,H);
+
+    for(var n=0;n<slots.length;n++){
+      var s = slots[n];
+      var ax = s.fx*W, ay = s.fy*H;
+      var col = s.soft ? SOFT : MAIN;
+
+      if(s.phase === 'wait'){
+        s.wait -= dt;
+        // the resting node, waiting in its place
+        ctx.fillStyle = 'rgba('+col+',0.30)';
+        ctx.beginPath(); ctx.arc(ax, ay, 2.2, 0, 6.284); ctx.fill();
+        if(s.wait <= 0){
+          s.path = buildPath(ax, ay);
+          s.d = 0; s.fade = 0; s.speed = rand(62, 104);   // shoots off, unhurried
+          s.phase = 'rise';
+        }
+        continue;
+      }
+
+      if(s.phase === 'rise'){
+        s.d += s.speed*dt;
+        s.fade = Math.min(1, s.fade + dt*2.4);
+        if(s.d >= s.path.total) s.phase = 'fade';
+      } else {
+        s.fade -= dt*1.3;
+        if(s.fade <= 0){ s.phase='wait'; s.wait = rand(.4, 2.2); continue; }
+      }
+
+      var head = pointAt(s.path, Math.min(s.d, s.path.total));
+      var A = s.fade;
+
+      ctx.save();
+      ctx.lineCap = 'butt';
+      ctx.lineJoin = 'miter';
+      ctx.shadowColor = 'rgba('+col+','+(0.5*A).toFixed(3)+')';
+      ctx.shadowBlur = 8;
+      for(var i=0;i<=head.i;i++){
+        var sg = s.path.segs[i];
+        var ex = (i===head.i)? head.x : sg.b.x;
+        var ey = (i===head.i)? head.y : sg.b.y;
+        var near = 1 - ((head.i - i)/Math.max(1, head.i+1))*0.7;
+        ctx.strokeStyle = 'rgba('+col+','+(LINE_A*A*near).toFixed(3)+')';
+        ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(sg.a.x, sg.a.y); ctx.lineTo(ex, ey); ctx.stroke();
+      }
+      ctx.restore();
+
+      // right-angle junctions already passed
+      for(var j=1;j<=head.i;j++){
+        var cj = s.path.segs[j].a;
+        ctx.fillStyle = 'rgba('+col+','+(0.34*A).toFixed(3)+')';
+        ctx.fillRect(cj.x-1.6, cj.y-1.6, 3.2, 3.2);
+      }
+
+      // the node itself, at the head
+      var g = ctx.createRadialGradient(head.x, head.y, 0, head.x, head.y, 13);
+      g.addColorStop(0,'rgba('+col+','+(0.38*A).toFixed(3)+')');
+      g.addColorStop(1,'rgba('+col+',0)');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(head.x, head.y, 13, 0, 6.284); ctx.fill();
+      ctx.fillStyle = 'rgba('+col+','+(NODE_A*A).toFixed(3)+')';
+      ctx.beginPath(); ctx.arc(head.x, head.y, 2.7, 0, 6.284); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,'+(0.5*A).toFixed(3)+')';
+      ctx.beginPath(); ctx.arc(head.x, head.y, 1.1, 0, 6.284); ctx.fill();
+    }
+  }
+
+  var rt;
+  window.addEventListener('resize', function(){ clearTimeout(rt); rt=setTimeout(resize,180); });
+  resize();
+  requestAnimationFrame(frame);
+})();
+</script>
+<script>
+/* v49 — cycle a gentle highlight across the teaching-tools map, one circle at a time */
+(function(){
+  var st=document.getElementById('toolsStage'); if(!st) return;
+  var h=st.querySelectorAll('.halo'), i=0, t=null, running=false; if(!h.length) return;
+  function step(){ h.forEach(function(x){x.classList.remove('lit')}); h[i].classList.add('lit'); i=(i+1)%h.length; t=setTimeout(step,1500); }
+  function start(){ if(!running){running=true; step();} }
+  function stop(){ running=false; clearTimeout(t); h.forEach(function(x){x.classList.remove('lit')}); }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ e[0].isIntersecting?start():stop(); },{threshold:.25}).observe(st);
+  } else start();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tech Valley Pakistan Trainings — Google for Education, Canva for Education, AI Trainings, and Change Management.">
+<title>Trainings — Tech Valley Pakistan v53</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto+Mono:wght@400;500&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#EA4335;
+  --red-deep:#C5221F;
+  --red-dark:#3D1715;
+  --red-soft:#FDEDEC;
+  --red-pale:#FFF8F7;
+  --red-mist:#F9E3E0;
+  --red-line:#F4D1CD;
+  --red-glow:rgba(234,67,53,.16);
+  --yellow:#FBBC05;
+  --blue:#4285F4;
+  --green:#34A853;
+  --ink:#202124;
+  --gray:#5F6368;
+  --gray-soft:#80868B;
+  --bg:#FFFFFF;
+  --bg-soft:#F7F8FA;
+  --border:#E7E3E1;
+  --radius-xl:38px;
+  --radius-lg:28px;
+  --radius-md:20px;
+  --radius-sm:14px;
+  --font-display:'Roboto',Arial,sans-serif;
+  --font-serif:'Instrument Serif',Georgia,serif;
+  --font-body:'Roboto',Arial,sans-serif;
+  --font-mono:'Roboto Mono',monospace;
+  --shadow:0 30px 80px -42px rgba(82,37,33,.24);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+ul{list-style:none}
+.wrap{max-width:1360px;margin:0 auto;padding:0 24px}
+.section{padding:104px 0;position:relative}
+.soft{background:linear-gradient(180deg,#fff 0%, #fffafa 100%)}
+.copy{font-size:16px;line-height:1.72;color:var(--gray)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.kicker{display:inline-flex;align-items:center;gap:9px;font:500 11px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red-deep)}
+.kicker::before{content:"";width:22px;height:1px;background:currentColor}
+.title{
+  font-family:var(--font-display);font-weight:500;letter-spacing:-.052em;line-height:.96;
+  font-size:clamp(42px,5vw,74px)
+}
+.title em,.section-title em,.cta-title em,.hero-title em,.why-title em{font-family:var(--font-serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.section-title,.cta-title,.why-title{font-family:var(--font-display);font-weight:500;letter-spacing:-.05em;line-height:.98;font-size:clamp(34px,4.2vw,60px)}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 22px;height:50px;border-radius:999px;font-size:14px;font-weight:500;transition:.2s transform,.2s box-shadow,.2s background}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--red);color:#fff;box-shadow:0 18px 34px -22px rgba(234,67,53,.55)}
+.btn.ghost{background:#fff;border:1px solid var(--red-line);color:var(--ink)}
+.dotmark{position:relative;width:34px;height:34px;flex:0 0 34px}
+.dotmark span{position:absolute;width:15px;height:15px;border-radius:50%}
+.dotmark span:nth-child(1){background:#4285F4;top:0;left:0}
+.dotmark span:nth-child(2){background:#EA4335;top:0;right:0}
+.dotmark span:nth-child(3){background:#FBBC05;bottom:0;left:0}
+.dotmark span:nth-child(4){background:#34A853;bottom:0;right:0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-name{font-size:21px;font-weight:700;letter-spacing:-.02em}
+.brand-name b{font-weight:900}
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(232,234,237,.92)}
+nav{max-width:1360px;margin:0 auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.navlinks{display:flex;align-items:center;gap:20px}
+.navlinks a{font-size:14px;font-weight:500;padding:7px 0;transition:.2s}
+.navlinks a:hover,.navlinks a.active{color:var(--red-deep)}
+.navlinks a.has-dd::after{content:"▾";font-size:9px;margin-left:5px;color:#9AA0A6}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;background:var(--ink);color:#fff;padding:11px 23px;font-size:14px;font-weight:500;cursor:pointer;transition:.2s}
+.nav-cta:hover{background:var(--red);transform:translateY(-1px)}
+.menu-btn{display:none;background:none;border:0;font-size:22px;cursor:pointer}
+
+
+/* ================= HERO ================= */
+.hero{padding:26px 24px 0;position:relative}
+.hero-shell{
+  max-width:1312px;min-height:690px;margin:0 auto;
+  border-radius:0 0 var(--radius-xl) var(--radius-xl);
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(520px 330px at 22% 18%, rgba(234,67,53,.20), transparent 68%),
+    radial-gradient(460px 300px at 88% 76%, rgba(234,67,53,.13), transparent 70%),
+    linear-gradient(135deg,#FFF7F6 0%,#FFFBFA 52%,#FFFFFF 100%);
+  border:1px solid rgba(234,67,53,.10);
+}
+.hero-gridlines{
+  position:absolute;inset:0;opacity:.16;
+  background-image:
+    linear-gradient(rgba(234,67,53,.26) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(234,67,53,.26) 1px,transparent 1px);
+  background-size:92px 92px;
+}
+.hero-risers{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;opacity:.9}
+@media (prefers-reduced-motion:reduce){.hero-risers{display:none}}
+
+/* image LEFT, copy RIGHT */
+.hero-content{
+  position:relative;z-index:3;min-height:690px;padding:74px 76px;
+  display:grid;grid-template-columns:.78fr 1.22fr;gap:52px;align-items:center;
+}
+.hero h1{font-size:clamp(56px,6.5vw,94px);line-height:.9;letter-spacing:-.062em;font-weight:500}
+.hero h1 em{display:block;color:var(--red-deep)}
+.hero .kicker{margin-bottom:26px}
+.hero-sub{max-width:560px;margin-top:26px;font-size:17px;line-height:1.72;color:#7A5350}
+.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.hero-meta span{
+  font:500 11px/1 var(--font-mono);letter-spacing:.09em;text-transform:uppercase;
+  color:var(--red-deep);display:inline-flex;align-items:center;gap:8px;
+}
+.hero-meta span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 10px rgba(234,67,53,.65)}
+
+/* the big soft-glow card holding the hero visual */
+.hero-board{
+  position:relative;padding:20px;border-radius:34px;
+  background:rgba(255,255,255,.86);
+  border:1px solid rgba(234,67,53,.16);
+  box-shadow:0 44px 110px -60px rgba(180,40,30,.60), 0 0 70px rgba(234,67,53,.10);
+  backdrop-filter:blur(6px);
+}
+.hero-board::before{
+  content:"";position:absolute;inset:-34px;border-radius:52px;z-index:-1;
+  background:radial-gradient(closest-side, rgba(234,67,53,.22), transparent 72%);
+  animation:board-glow 7s ease-in-out infinite alternate;
+}
+@keyframes board-glow{from{opacity:.55;transform:scale(.97)}to{opacity:1;transform:scale(1.03)}}
+@media (prefers-reduced-motion:reduce){.hero-board::before{animation:none}}
+.hero-board-visual{border-radius:24px;overflow:hidden;background:#fff;padding:12px}
+.hero-board-visual img{width:100%;height:300px;object-fit:cover;border-radius:18px}
+.hero-board-second{
+  display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;
+  margin-top:12px;padding:12px;border-radius:18px;
+  background:var(--red-pale);border:1px solid var(--red-line);
+}
+.hero-board-second img{width:104px;height:74px;object-fit:cover;border-radius:12px}
+.hero-board-second strong{display:block;font-size:14px;font-weight:500;letter-spacing:-.02em}
+.hero-board-second span{display:block;margin-top:4px;font-size:11.5px;line-height:1.5;color:var(--gray)}
+.hero-board-visual img{height:250px}
+.hero-board-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}
+.hero-board-foot div{
+  background:var(--red-pale);border:1px solid var(--red-line);
+  border-radius:14px;padding:12px 11px;
+}
+.hero-board-foot strong{display:block;font-size:19px;font-weight:500;letter-spacing:-.03em}
+.hero-board-foot span{display:block;margin-top:4px;font-size:11px;line-height:1.45;color:var(--gray)}
+.hero-chip{
+  position:absolute;right:-16px;top:38px;background:#fff;
+  border:1px solid var(--red-line);border-radius:16px;padding:12px 15px;
+  box-shadow:0 22px 48px -30px rgba(180,40,30,.55);font-size:12px;
+}
+.hero-chip b{display:block;font-size:17px;font-weight:500;margin-bottom:2px}
+
+/* ================= shared bits ================= */
+.section-title{font-size:clamp(40px,4.3vw,62px);line-height:.96;letter-spacing:-.05em;font-weight:500}
+.section-title em,.why-title em,.cta-title em,.hero h1 em{
+  font-family:var(--font-serif);font-weight:400;font-style:italic;letter-spacing:-.015em;
+}
+.icon-glow{
+  width:46px;height:46px;border-radius:14px;flex:0 0 46px;
+  display:grid;place-items:center;color:var(--red);
+  background:var(--red-pale);
+  border:1px solid rgba(234,67,53,.34);
+  box-shadow:0 0 0 4px rgba(234,67,53,.06), 0 0 20px rgba(234,67,53,.24);
+}
+.icon-glow svg{
+  width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;
+  stroke-linecap:round;stroke-linejoin:round;
+  filter:drop-shadow(0 0 4px rgba(234,67,53,.45));
+}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.canva-strip-copy .chip-row{margin-top:16px;gap:6px}
+.canva-strip-copy .chip-row span{padding:7px 11px;font-size:10px}
+.chip-row span{
+  font:500 11px/1 var(--font-mono);letter-spacing:.07em;text-transform:uppercase;
+  padding:9px 13px;border-radius:999px;background:var(--red-pale);
+  border:1px solid var(--red-line);color:var(--red-deep);
+}
+
+/* ============ ABOUT TRAININGS — split card ============ */
+.about-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:34px;align-items:stretch}
+.about-card{
+  background:#fff;border:1px solid var(--red-line);border-radius:30px;padding:46px 44px;
+  box-shadow:0 30px 80px -60px rgba(180,40,30,.45);
+}
+.benefit-list{display:grid;gap:16px;margin-top:30px}
+.benefit-item{display:flex;gap:15px;align-items:flex-start}
+.benefit-item strong{display:block;font-size:15px;font-weight:500;letter-spacing:-.02em}
+.benefit-item span{display:block;margin-top:5px;font-size:13px;line-height:1.6;color:var(--gray)}
+.about-photo{
+  border-radius:30px;overflow:hidden;position:relative;min-height:460px;
+  border:1px solid var(--red-line);
+  box-shadow:0 34px 90px -60px rgba(180,40,30,.55);
+}
+.about-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.about-photo .tagline{
+  position:absolute;left:20px;right:20px;bottom:20px;z-index:2;
+  background:rgba(255,255,255,.93);border:1px solid var(--red-line);
+  border-radius:20px;padding:18px 20px;backdrop-filter:blur(8px);
+}
+.about-photo .tagline strong{display:block;font-size:16px;font-weight:500}
+.about-photo .tagline span{display:block;margin-top:5px;font-size:12.5px;line-height:1.55;color:var(--gray)}
+
+/* ============ TRACK 01 — feature-card grid (template style) ============ */
+.track-head{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:end;margin-bottom:40px}
+.track-head .copy{padding-bottom:5px}
+.gfe-layout{display:grid;grid-template-columns:1.02fr .98fr;gap:26px;align-items:start}
+.gfe-photo{
+  border-radius:28px;overflow:hidden;position:relative;min-height:430px;
+  border:1px solid var(--red-line);box-shadow:0 32px 84px -58px rgba(180,40,30,.55);
+}
+.gfe-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.gfe-photo .note{
+  position:absolute;left:18px;right:18px;bottom:18px;
+  background:rgba(255,255,255,.94);border:1px solid var(--red-line);
+  border-radius:18px;padding:16px 18px;backdrop-filter:blur(8px);
+}
+.gfe-photo .note strong{display:block;font-size:15px;font-weight:500}
+.gfe-photo .note span{display:block;margin-top:5px;font-size:12px;line-height:1.55;color:var(--gray)}
+.feature-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f-card{
+  background:#fff;border:1px solid var(--red-line);border-radius:22px;padding:24px 22px;
+  box-shadow:0 22px 56px -46px rgba(180,40,30,.45);transition:.25s transform,.25s box-shadow;
+}
+.f-card:hover{transform:translateY(-4px);box-shadow:0 30px 70px -44px rgba(180,40,30,.6)}
+.f-card strong{display:block;margin-top:16px;font-size:15.5px;font-weight:500;letter-spacing:-.02em}
+.f-card p{margin-top:7px;font-size:13px;line-height:1.62;color:var(--gray)}
+/* one highlighted card, like the template's blue tile */
+.f-card.accent{
+  background:linear-gradient(150deg,var(--red) 0%,#D93025 100%);
+  border-color:transparent;color:#fff;
+  box-shadow:0 28px 66px -38px rgba(234,67,53,.85);
+}
+.f-card.accent p{color:rgba(255,255,255,.86)}
+.f-card.accent .icon-glow{
+  background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.34);color:#fff;
+  box-shadow:0 0 0 4px rgba(255,255,255,.08);
+}
+.f-card.accent .icon-glow svg{filter:none}
+.f-card.wide{grid-column:1/-1}
+.module-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.module-card{
+  border-top:2px solid var(--red-line);padding-top:16px;
+}
+.module-card strong{display:block;font-size:15px;font-weight:500;letter-spacing:-.02em}
+.module-card span{display:block;margin-top:6px;font-size:12.5px;line-height:1.6;color:var(--gray)}
+
+/* ============ TRACK 02 — CANVA long strip from the right ============ */
+.canva-section{padding:76px 0;position:relative;overflow:hidden}
+.canva-head{max-width:1360px;margin:0 auto;padding:0 24px 42px;display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:end}
+.canva-strip{
+  margin-left:96px;               /* leaves space on the left, runs off to the right */
+  border-radius:40px 0 0 40px;
+  background:linear-gradient(100deg,#FFFFFF 0%,#FFF6F5 42%,#FFE9E6 100%);
+  border:1px solid rgba(234,67,53,.18);border-right:0;
+  box-shadow:0 44px 110px -66px rgba(180,40,30,.60), inset 0 0 90px rgba(234,67,53,.06);
+  padding:14px 0 14px 14px;
+  display:grid;grid-template-columns:.58fr 1.42fr;gap:22px;align-items:center;
+}
+.canva-strip-copy{padding:4px 0 4px 12px;max-width:400px}
+.canva-strip-copy h3{font-size:23px;font-weight:500;letter-spacing:-.035em;line-height:1.1}
+.canva-strip-copy p{margin-top:12px;font-size:13.5px;line-height:1.68;color:var(--gray)}
+.canva-image-wrap{
+  border-radius:30px 0 0 30px;overflow:hidden;background:#fff;
+  border:1px solid rgba(234,67,53,.14);border-right:0;
+  box-shadow:0 30px 70px -52px rgba(180,40,30,.5);
+}
+.canva-image-wrap img{width:100%;height:auto;object-fit:contain;display:block}
+.canva-points{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1360px;margin:44px auto 0;padding:0 24px}
+.canva-point{display:flex;gap:14px;align-items:flex-start}
+.canva-point strong{display:block;font-size:15px;font-weight:500;letter-spacing:-.02em}
+.canva-point span{display:block;margin-top:6px;font-size:13px;line-height:1.62;color:var(--gray)}
+
+/* ============ TRACK 03 — AI, stat tiles + photo ============ */
+.ai-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.ai-photo{
+  border-radius:30px;overflow:hidden;position:relative;min-height:470px;
+  border:1px solid var(--red-line);box-shadow:0 34px 90px -60px rgba(180,40,30,.55);
+}
+.ai-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.ai-tiles{display:grid;gap:12px;margin-top:26px}
+.ai-tile{
+  display:flex;gap:15px;align-items:flex-start;
+  background:#fff;border:1px solid var(--red-line);border-radius:20px;padding:20px 22px;
+  box-shadow:0 20px 52px -46px rgba(180,40,30,.45);
+}
+.ai-tile strong{display:block;font-size:15px;font-weight:500;letter-spacing:-.02em}
+.ai-tile span{display:block;margin-top:5px;font-size:13px;line-height:1.62;color:var(--gray)}
+
+/* ============ TRACK 04 — Change Management journey ============ */
+.change-layout{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.journey{display:grid;gap:0;margin-top:30px;position:relative}
+.journey::before{content:"";position:absolute;left:23px;top:14px;bottom:14px;width:2px;background:linear-gradient(180deg,var(--red),var(--red-line))}
+.j-step{display:flex;gap:20px;align-items:flex-start;padding:16px 0;position:relative}
+.j-num{
+  width:48px;height:48px;flex:0 0 48px;border-radius:50%;display:grid;place-items:center;
+  background:#fff;border:1.5px solid rgba(234,67,53,.40);color:var(--red-deep);
+  font:500 13px/1 var(--font-mono);
+  box-shadow:0 0 0 5px rgba(234,67,53,.07), 0 0 22px rgba(234,67,53,.26);
+  position:relative;z-index:1;
+}
+.j-step strong{display:block;font-size:16px;font-weight:500;letter-spacing:-.025em}
+.j-step span{display:block;margin-top:6px;font-size:13.5px;line-height:1.65;color:var(--gray)}
+.change-photo{
+  border-radius:30px;overflow:hidden;position:relative;min-height:500px;
+  border:1px solid var(--red-line);box-shadow:0 34px 90px -60px rgba(180,40,30,.55);
+}
+.change-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.change-photo .note{
+  position:absolute;left:18px;right:18px;bottom:18px;
+  background:rgba(255,255,255,.94);border:1px solid var(--red-line);
+  border-radius:18px;padding:16px 18px;backdrop-filter:blur(8px);
+}
+.change-photo .note strong{display:block;font-size:15px;font-weight:500}
+.change-photo .note span{display:block;margin-top:5px;font-size:12px;line-height:1.55;color:var(--gray)}
+
+/* ============ WHY — asymmetric bento ============ */
+.why-shell{display:grid;grid-template-columns:.82fr 1.18fr;gap:48px;align-items:start}
+.metrics-row{display:grid;gap:10px;margin-top:28px}
+.metrics-row span{
+  display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink);
+  padding:13px 16px;border-radius:14px;background:var(--red-pale);border:1px solid var(--red-line);
+}
+.metrics-row span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 10px rgba(234,67,53,.7);flex:0 0 7px}
+.why-bento{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.why-card{
+  background:#fff;border:1px solid var(--red-line);border-radius:22px;padding:24px 22px;
+  box-shadow:0 22px 56px -48px rgba(180,40,30,.45);transition:.25s transform,.25s box-shadow;
+}
+.why-card:hover{transform:translateY(-4px);box-shadow:0 30px 70px -44px rgba(180,40,30,.58)}
+.why-card strong{display:block;margin-top:15px;font-size:15.5px;font-weight:500;letter-spacing:-.025em}
+.why-card p{margin-top:7px;font-size:13px;line-height:1.62;color:var(--gray)}
+.why-card.feature{grid-column:span 2;background:linear-gradient(150deg,#FFF6F5,#FFFFFF)}
+.why-card.feature strong{font-size:19px}
+.why-card.feature p{font-size:13.5px}
+.why-card.dark{
+  grid-column:span 1;background:linear-gradient(150deg,var(--red) 0%,#C5221F 100%);
+  border-color:transparent;color:#fff;box-shadow:0 28px 66px -38px rgba(234,67,53,.8);
+}
+.why-card.dark p{color:rgba(255,255,255,.86)}
+.why-card.dark .icon-glow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.34);color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.08)}
+.why-card.dark .icon-glow svg{filter:none}
+.why-card.tall{grid-column:span 2}
+
+/* ============ PRE-CTA STRIPE ============ */
+.pre-cta{padding:0 24px}
+.join-card{
+  max-width:1040px;margin:0 auto;min-height:132px;
+  border-radius:var(--radius-xl);overflow:hidden;position:relative;
+  background:linear-gradient(135deg,#FDEDEC 0%,#FFF7F6 55%,#FFFFFF 100%);
+  border:1px solid rgba(234,67,53,.18);
+  color:var(--ink);padding:26px 56px;display:flex;justify-content:space-between;align-items:center;gap:32px;
+  animation:stripe-glow 6.5s ease-in-out infinite alternate;
+}
+@keyframes stripe-glow{
+  from{box-shadow:0 22px 52px -34px rgba(180,40,30,.30), inset 0 0 50px rgba(234,67,53,.05)}
+  to{box-shadow:0 26px 64px -34px rgba(180,40,30,.52), inset 0 0 84px rgba(234,67,53,.14)}
+}
+.join-card::after{
+  content:"";position:absolute;top:0;bottom:0;width:38%;
+  background:linear-gradient(100deg,transparent,rgba(234,67,53,.16),transparent);
+  animation:stripe-sweep 7s ease-in-out infinite;pointer-events:none;
+}
+@keyframes stripe-sweep{0%{left:-40%}55%{left:102%}100%{left:102%}}
+@media (prefers-reduced-motion:reduce){.join-card,.join-card::after{animation:none}}
+.join-card h3{font-size:24px;font-weight:500;letter-spacing:-.03em}
+.join-card p{color:var(--gray);font-size:14px;margin-top:8px}
+
+/* ============ CTA ============ */
+/* CTA — v16 About panel, shared across all pages */
+.cta-section{padding:96px 24px;background:#fff}
+.cta-box{
+  max-width:1230px;margin:0 auto;border-radius:var(--radius-xl);
+  min-height:330px;background:
+    radial-gradient(450px 240px at 75% 10%,rgba(234,67,53,.55),transparent 65%),
+    linear-gradient(135deg,#37100C 0%,#471712 45%,#68221B 100%);
+  color:#fff;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:55px 24px
+}
+.cta-box::before{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:86px 86px;
+  filter:drop-shadow(0 0 18px rgba(234,67,53,.07))
+}
+.cta-box .content{position:relative;z-index:2;max-width:700px}
+.cta-box .section-title{font-size:clamp(42px,5vw,68px)}
+.cta-box .section-title em{font-family:var(--font-serif);font-weight:400;font-style:italic;color:#F6C7C1}
+.cta-box p{color:#EDD2CD;max-width:540px;margin:22px auto 28px;line-height:1.65}
+.cta-box .cta-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn.white{background:#fff;color:#471712}
+.btn.white:hover{transform:translateY(-2px)}
+.btn.ghost-light{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.20);color:#fff}
+.cta-float{position:absolute;right:56px;bottom:48px;width:140px;height:140px;border-radius:50%;border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 0 0 14px rgba(255,255,255,.04)}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:1180px){
+  .hero h1{font-size:clamp(46px,5.6vw,74px)}
+  .hero-content{padding:60px 44px;gap:40px}
+}
+@media (max-width:1024px){
+  .hero-content,.about-grid,.gfe-layout,.ai-layout,.change-layout,.why-shell,
+  .track-head,.canva-head{grid-template-columns:1fr}
+  .hero-content{min-height:0}
+  .hero-shell{min-height:0}
+  .canva-strip{grid-template-columns:1fr;margin-left:24px}
+  .why-bento{grid-template-columns:1fr 1fr}
+  .why-card.feature,.why-card.tall{grid-column:span 2}
+  .canva-points{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .hero{padding:14px 12px 0}
+  .hero-content{padding:48px 24px}
+  .hero h1{font-size:clamp(38px,8.6vw,56px)}
+  .hero-chip{display:none}
+  .about-card{padding:32px 24px}
+  .feature-cards,.module-strip,.why-bento{grid-template-columns:1fr}
+  .why-card.feature,.why-card.tall,.f-card.wide{grid-column:span 1}
+  .canva-strip{margin-left:12px;border-radius:26px 0 0 26px;padding:18px 0 18px 18px}
+  .join-card{flex-direction:column;align-items:flex-start;padding:26px 24px}
+  .cta-box{padding:44px 20px 84px}
+  .footer-top{grid-template-columns:1fr}
+  .menu-btn{display:block}
+  .navlinks{display:none}
+  .navlinks.open{display:flex;position:absolute;left:18px;right:18px;top:70px;background:#fff;border:1px solid var(--border);border-radius:20px;padding:18px;flex-direction:column;align-items:flex-start}
+}
+
+/* footer — About panel, shared across all pages except Home */
+footer{background:#161719;color:#E8EAED;padding:76px 0 30px}
+.footer-top{display:grid;grid-template-columns:1.4fr .8fr .8fr .8fr 1.2fr;gap:32px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .brand-name{color:#fff}
+.footer-brand p{color:#9AA0A6;font-size:14px;margin:18px 0 22px;max-width:270px;line-height:1.65}
+.social-row{display:flex;gap:10px}
+.social-row a{width:36px;height:36px;border:1px solid rgba(255,255,255,.14);border-radius:50%;display:grid;place-items:center;font-size:12px}
+.social-row a:hover{background:#4285F4;border-color:#4285F4}
+.footer-col h5,.footer-newsletter h5{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#9AA0A6;margin-bottom:20px}
+.footer-col ul{display:grid;gap:0}
+.footer-col li{margin-bottom:13px;font-size:14px;color:#D5D8DC}
+.footer-col a:hover{color:#4285F4}
+.footer-newsletter{background:rgba(255,255,255,.05);padding:22px;border-radius:18px}
+.footer-newsletter p{font-size:12px;color:#9AA0A6;line-height:1.55}
+.footer-newsletter form{display:flex;gap:8px;margin-top:14px}
+.footer-newsletter input{min-width:0;flex:1;height:auto;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;padding:11px 12px;outline:none}
+.footer-newsletter input::placeholder{color:#9AA0A6}
+.footer-newsletter button{height:auto;border:0;border-radius:10px;padding:11px 15px;font-size:12px;font-weight:600;cursor:pointer;background:#fff;color:#161719}
+.footer-bottom{display:flex;justify-content:space-between;gap:24px;padding-top:26px;border-top:0;color:#8A9096;font-size:12px}
+
+
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="techvalley-home-v53.html" class="brand" aria-label="Tech Valley home">
+      <div class="dotmark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="brand-name">Tech <b>Valley</b></div>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    <div class="navlinks" id="navLinks">
+      <a href="techvalley-home-v53.html">Home</a>
+      <a href="techvalley-about-v53.html" class="has-dd">About Us</a>
+      <a href="techvalley-products-v53.html" class="has-dd">Products</a>
+      <a href="techvalley-programs-v53.html" class="has-dd">Programs</a>
+      <a href="techvalley-trainings-v53.html" class="has-dd active">Trainings</a>
+      <a href="techvalley-consultation-v53.html">Consultation</a>
+      <a href="techvalley-research-v53.html">Research</a>
+      <a href="techvalley-press-v53.html" class="has-dd">Resources</a>
+    </div>
+    <a class="nav-cta" href="#training-cta">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- 1. HERO — visual left, copy right -->
+<section class="hero">
+  <div class="hero-shell">
+    <div class="hero-gridlines" aria-hidden="true"></div>
+    <canvas class="hero-risers" aria-hidden="true"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-board reveal">
+        <div class="hero-board-visual">
+          <img src="assets/training-hero-ill-left-v23.jpg" alt="Google for Education training illustration">
+        </div>
+        <div class="hero-board-second">
+          <img src="assets/training-hero-ill-right-v23.jpg" alt="Creative and AI-forward learning illustration">
+          <div>
+            <strong>Creative &amp; modern instruction</strong>
+            <span>From design storytelling to AI fluency, every session is built for real classroom use.</span>
+          </div>
+        </div>
+        <div class="hero-board-foot">
+          <div><strong>04</strong><span>flagship training tracks</span></div>
+          <div><strong>Hands-on</strong><span>practice-led learning design</span></div>
+          <div><strong>Custom</strong><span>for institutions and teams</span></div>
+        </div>
+        <div class="hero-chip"><b>Certified</b>Google &amp; Canva pathways</div>
+      </div>
+
+      <div class="reveal">
+        <div class="kicker">Learning Ecosystem</div>
+        <h1>Trainings that <em>elevate Pakistan’s</em> digital classroom.</h1>
+        <p class="hero-sub">Upskilling Pakistan’s educators, institutions, and professionals through practical, certified, and human-centered learning experiences — designed with Google-powered tools, creative platforms, and AI-forward skills for the future.</p>
+        <div class="hero-actions btn-row">
+          <a class="btn primary" href="#tracks">Explore Training Tracks</a>
+          <a class="btn ghost" href="#training-cta">Request a Session</a>
+        </div>
+        <div class="hero-meta">
+          <span>Certified pathways</span>
+          <span>Bilingual delivery</span>
+          <span>Institutional workshops</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. ABOUT TRAININGS -->
+<section class="section soft">
+  <div class="wrap about-grid">
+    <div class="about-card reveal">
+      <div class="kicker">About Trainings</div>
+      <h2 class="section-title" style="margin-top:18px">Build practical skills with <em>confidence</em>.</h2>
+      <p class="copy" style="margin-top:20px">At Tech Valley, we offer hands-on, certified, and accessible training tailored for schools, teachers, and individuals who want to build digital competence and stay ahead in an AI-driven world. Our training programs are designed in collaboration with Google and leading platforms to ensure real-world impact.</p>
+      <div class="benefit-list">
+        <div class="benefit-item">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 5-3.5 7.7-7 9-3.5-1.3-7-4-7-9V7l7-4z"/><path d="M9.5 12.5l1.8 1.8 3.4-3.7"/></svg></div>
+          <div><strong>Certified learning</strong><span>Structured sessions aligned with globally recognized digital tools.</span></div>
+        </div>
+        <div class="benefit-item">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4z"/><path d="M8 5v4M16 5v4M8 13h3"/></svg></div>
+          <div><strong>Practical workshops</strong><span>Interactive, applied training built for real classroom and workplace use.</span></div>
+        </div>
+        <div class="benefit-item">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 20c4 0 7-3.6 7-8s-3-8-7-8-7 3.6-7 8 3 8 7 8z"/><path d="M12 8v4l2.5 2.5"/></svg></div>
+          <div><strong>Future-ready content</strong><span>Focused on AI literacy, digital creativity, and sustainable adoption.</span></div>
+        </div>
+        <div class="benefit-item">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M3 18h18"/><path d="M7 18V9l5-3 5 3v9"/><path d="M10 14h4"/></svg></div>
+          <div><strong>Institutional support</strong><span>Flexible for schools, universities, NGOs, and professional teams.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-photo reveal">
+      <img src="assets/training-about-group-v23.jpg" alt="Tech Valley training participants group photo">
+      <div class="tagline">
+        <strong>Learning that reaches real classrooms</strong>
+        <span>Sessions delivered with educators, institutions, and professional teams across Pakistan.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. GOOGLE FOR EDUCATION -->
+<section class="section" id="tracks">
+  <div class="wrap">
+    <div class="track-head reveal">
+      <div>
+        <div class="kicker">Track 01</div>
+        <h2 class="section-title" style="margin-top:18px">Google for <em>Education</em></h2>
+      </div>
+      <p class="copy">Google for Education training equips educators and IT professionals with skills to integrate technology effectively. They offer Google Certified Educator pathways (Level 1 and 2), hands-on sessions in Google Workspace for teaching and learning, and administrative certifications for managing ChromeOS and Google Workspace. On-demand sessions also cover tools like Google Classroom, Forms, and Meet.</p>
+    </div>
+
+    <div class="gfe-layout reveal">
+      <div class="gfe-photo">
+        <img src="assets/training-gfe-photo-v23.jpg" alt="Google for Education training session">
+        <div class="note">
+          <strong>Designed for educators &amp; admins</strong>
+          <span>Workspace setup, classroom workflows, and implementation support tailored for institutions.</span>
+        </div>
+      </div>
+
+      <div class="feature-cards">
+        <div class="f-card">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4z"/><path d="M8 5v4M16 5v4"/></svg></div>
+          <strong>Google Workspace fundamentals</strong>
+          <p>Build confidence with Classroom, Drive, Docs, Slides, Meet, Forms, and admin workflows.</p>
+        </div>
+        <div class="f-card accent">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 4l8 4-8 4-8-4 8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 16l8 4 8-4"/></svg></div>
+          <strong>Certification support</strong>
+          <p>Prepare educators for Google Certified Educator pathways and institutional rollouts.</p>
+        </div>
+        <div class="f-card wide">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20V8h10v12"/><path d="M9 11h6M9 14h6"/></svg></div>
+          <strong>Administrative readiness</strong>
+          <p>Strengthen deployment, management, and day-to-day usage of Google for Education environments — including ChromeOS and Workspace administration.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="module-strip reveal">
+      <div class="module-card"><strong>Classroom setup</strong><span>Assignments, rubrics, communication, and streamlined teacher workflows.</span></div>
+      <div class="module-card"><strong>Digital collaboration</strong><span>Shared docs, teamwork systems, and student-centered learning practices.</span></div>
+      <div class="module-card"><strong>Institutional rollout</strong><span>Readiness plans for school-wide or district-wide implementation.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CANVA FOR EDUCATION — long strip running off to the right -->
+<section class="canva-section soft">
+  <div class="canva-head reveal">
+    <div>
+      <div class="kicker">Track 02</div>
+      <h2 class="section-title" style="margin-top:18px">Canva for <em>Education</em></h2>
+    </div>
+    <p class="copy">Canva courses help educators create engaging content and design stunning educational materials. Certifications include “All in the Classroom” and “Teacher Essentials” to validate knowledge. On-demand sessions provide practical applications for creating visual classroom resources like presentations, infographics, and lesson plans. These courses utilize easy-to-use tools and Canva’s AI features.</p>
+  </div>
+
+  <div class="canva-strip reveal">
+    <div class="canva-strip-copy">
+      <h3>Design that teaches before a word is spoken.</h3>
+      <p>Templates, storytelling and AI-assisted design come together so educators can build classroom-ready material in minutes, not evenings.</p>
+      <div class="chip-row">
+        <span>Presentations</span>
+        <span>Infographics</span>
+        <span>Lesson plans</span>
+        <span>Classroom storytelling</span>
+        <span>Visual templates</span>
+        <span>AI-assisted design</span>
+      </div>
+    </div>
+    <div class="canva-image-wrap">
+      <img src="assets/training-canva-original.png" alt="Canva for Education training visual">
+    </div>
+  </div>
+
+  <div class="canva-points reveal">
+    <div class="canva-point">
+      <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div>
+      <div><strong>Design for instruction</strong><span>Create beautiful, easy-to-understand learning materials that improve engagement.</span></div>
+    </div>
+    <div class="canva-point">
+      <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M4 16l5-5 4 4 7-7"/></svg></div>
+      <div><strong>Visual storytelling</strong><span>Turn ideas into compelling classroom content, student projects, and communication pieces.</span></div>
+    </div>
+    <div class="canva-point">
+      <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></div>
+      <div><strong>Creative confidence</strong><span>Empower teachers to design faster with templates, collaboration tools, and AI enhancements.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. AI TRAININGS -->
+<section class="section">
+  <div class="wrap ai-layout">
+    <div class="reveal">
+      <div class="kicker">Track 03</div>
+      <h2 class="section-title" style="margin-top:18px">AI <em>Trainings</em></h2>
+      <p class="copy" style="margin-top:20px">These courses aim to help participants innovate with intelligence and transform education by providing practical, hands-on AI training. Offerings include sessions about AI-powered research and note-taking tools, the AI Essentials and Prompt Essentials courses, fundamental AI concepts, understanding Generative AI, and identifying opportunities to improve productivity.</p>
+      <div class="chip-row">
+        <span>Gemini</span>
+        <span>NotebookLM</span>
+        <span>Prompt Essentials</span>
+        <span>AI research workflows</span>
+        <span>Responsible AI</span>
+        <span>Productivity</span>
+      </div>
+      <div class="ai-tiles">
+        <div class="ai-tile">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5L12 3z"/></svg></div>
+          <div><strong>Foundational AI literacy</strong><span>Help participants understand AI concepts, use cases, and real-world implications.</span></div>
+        </div>
+        <div class="ai-tile">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M8 14c-1.2-1-2-2.5-2-4.2A6 6 0 0118 10c0 1.7-.8 3.2-2 4.2-.7.6-1 1.1-1 1.8H9c0-.7-.3-1.2-1-1.8z"/></svg></div>
+          <div><strong>Practical AI workflows</strong><span>Learn note-taking, summarization, brainstorming, and content support through guided prompts.</span></div>
+        </div>
+        <div class="ai-tile">
+          <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 20c4 0 7-3.6 7-8s-3-8-7-8-7 3.6-7 8 3 8 7 8z"/><path d="M9 12h6"/><path d="M12 9v6"/></svg></div>
+          <div><strong>Responsible adoption</strong><span>Introduce safe, thoughtful, and ethical approaches to AI-enabled teaching and work.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-photo reveal">
+      <img src="assets/training-ai-photo-v23.jpg" alt="AI training session with educators and professionals">
+    </div>
+  </div>
+</section>
+
+<!-- 6. CHANGE MANAGEMENT -->
+<section class="section soft">
+  <div class="wrap change-layout">
+    <div class="change-photo reveal">
+      <img src="assets/training-change-photo-v23.jpg" alt="Change management training session">
+      <div class="note">
+        <strong>Beyond tool training</strong>
+        <span>We help teams shift processes, confidence, and culture — not just complete a workshop.</span>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="kicker">Track 04</div>
+      <h2 class="section-title" style="margin-top:18px">Change <em>Management</em></h2>
+      <p class="copy" style="margin-top:20px">At Tech Valley, we understand that implementing new technology is only part of the journey. Real transformation happens when people, processes, and mindsets evolve together. Our Change Management services help schools, institutions, and organizations successfully transition to digital-first environments with clarity, strategy, and support at every step.</p>
+      <div class="journey">
+        <div class="j-step">
+          <div class="j-num">01</div>
+          <div><strong>Assess readiness</strong><span>Understand organizational goals, current workflows, and the change capacity of your teams.</span></div>
+        </div>
+        <div class="j-step">
+          <div class="j-num">02</div>
+          <div><strong>Plan implementation</strong><span>Map the training journey, stakeholder support, and communications for smooth adoption.</span></div>
+        </div>
+        <div class="j-step">
+          <div class="j-num">03</div>
+          <div><strong>Embed new habits</strong><span>Ensure technology is translated into sustainable day-to-day practice with confidence.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. WHY TRAIN WITH TECH VALLEY -->
+<section class="section">
+  <div class="wrap why-shell">
+    <div class="reveal">
+      <div class="kicker">Why train with Tech Valley</div>
+      <h2 class="section-title why-title" style="margin-top:18px">A more modern way to build <em>digital confidence</em>.</h2>
+      <p class="copy" style="margin-top:20px">Whether you need a school-wide rollout or a focused workshop series, our training approach is designed to create practical momentum — structured, human, flexible, and future-facing.</p>
+      <div class="metrics-row">
+        <span>Official certifications from Google and Canva</span>
+        <span>Bilingual delivery (English &amp; Urdu)</span>
+        <span>Hands-on learning for real-world use</span>
+      </div>
+    </div>
+
+    <div class="why-bento reveal">
+      <div class="why-card feature">
+        <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 5-3.5 7.7-7 9-3.5-1.3-7-4-7-9V7l7-4z"/><path d="M9.5 12.5l1.8 1.8 3.4-3.7"/></svg></div>
+        <strong>Globally recognized, locally relevant</strong>
+        <p>Our sessions bring together internationally trusted platforms and on-ground context, making the learning relevant for Pakistan’s classrooms, institutions, and teams.</p>
+      </div>
+      <div class="why-card dark">
+        <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 20c4 0 7-3.6 7-8s-3-8-7-8-7 3.6-7 8 3 8 7 8z"/><path d="M8 12h8"/></svg></div>
+        <strong>Bilingual delivery</strong>
+        <p>Sessions facilitated in English and Urdu for stronger clarity and inclusion.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></svg></div>
+        <strong>Practical learning</strong>
+        <p>Every workshop emphasizes what participants can actually do after the session.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4z"/><path d="M9 11h6M9 15h4"/></svg></div>
+        <strong>Trainer expertise</strong>
+        <p>Trainers bring global recognition together with local understanding.</p>
+      </div>
+      <div class="why-card">
+        <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M5 18l4-4 3 3 7-7"/></svg></div>
+        <strong>Future-ready mindset</strong>
+        <p>Participants leave with the confidence to keep learning, adapting, and implementing.</p>
+      </div>
+      <div class="why-card tall">
+        <div class="icon-glow"><svg viewBox="0 0 24 24"><path d="M4 18h16"/><path d="M7 18V8l5-3 5 3v10"/><path d="M9 12h6"/></svg></div>
+        <strong>Customizable for schools, universities &amp; NGOs</strong>
+        <p>Training formats can be tailored for educators, leadership teams, administrative staff, or cross-functional groups.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PRE-CTA STRIPE -->
+<section class="pre-cta">
+  <div class="join-card reveal">
+    <div>
+      <h3>Not sure which track fits your institution?</h3>
+      <p>Our team can map a training pathway for your educators and teams.</p>
+    </div>
+    <a href="#tracks" class="btn primary">Browse tracks →</a>
+  </div>
+</section>
+
+<!-- 9. CTA -->
+<section class="cta-section" id="training-cta">
+  <div class="cta-box reveal">
+    <div class="content">
+      <div class="kicker" style="color:#F6C7C1;justify-content:center">Ready to Upskill?</div>
+      <h2 class="section-title" style="margin-top:18px">Ready to host a session or build a <em>future-ready team</em>?</h2>
+      <p>Let’s shape a practical training experience for your school, institution, or organization — with the right mix of technology, creativity, AI literacy, and implementation support.</p>
+      <div class="cta-actions">
+        <a class="btn white" href="mailto:hello@techvalley.pk">Request a Training</a>
+        <a class="btn ghost-light" href="techvalley-programs-v53.html">Explore Programs</a>
+      </div>
+    </div>
+    <span class="cta-float" aria-hidden="true"></span>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="dotmark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <div class="brand-name">Tech <b>Valley</b></div>
+        </div>
+        <p>Let’s connect and explore how Tech Valley can empower your vision for digital transformation.</p>
+        <div class="social-row"><a href="#">in</a><a href="#">f</a><a href="#">ig</a><a href="#">yt</a><a href="#">x</a></div>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="techvalley-home-v53.html">Home</a></li>
+          <li><a href="techvalley-about-v53.html">About Us</a></li>
+          <li><a href="techvalley-press-v53.html">Press Releases</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Offerings</h5>
+        <ul>
+          <li><a href="techvalley-products-v53.html">Products</a></li>
+          <li><a href="techvalley-programs-v53.html">Programs</a></li>
+          <li><a href="techvalley-trainings-v53.html">Trainings</a></li>
+          <li><a href="techvalley-consultation-v53.html">Consultation</a></li>
+          <li><a href="techvalley-research-v53.html">Research</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Location</h5>
+        <ul>
+          <li>17, Main Sahibzada Abdul Qayyum Rd</li>
+          <li>Sector I-8/3, Islamabad</li>
+          <li>+92 51 6126464</li>
+          <li>hello@techvalley.pk</li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Stay updated</h5>
+        <p>Get news on products, programs and partnerships.</p>
+        <form><input type="email" placeholder="Enter your email" aria-label="Email address"><button type="button">Join</button></form>
+      </div>
+    </div>
+    <div class="footer-bottom"><div>© 2026 Tech Valley Pakistan. All rights reserved.</div><div>Privacy Policy · Terms of Service</div></div>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{ if(entry.isIntersecting){ entry.target.classList.add('visible'); } });
+},{threshold:0.18});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+menuBtn?.addEventListener('click',()=>navLinks.classList.toggle('open'));
+</script>
+<script>
+/* Trainings hero — the background nodes shoot off along straight, right-angled tracks,
+   fade out partway up, and are replaced in the same slot by a fresh one. */
+(function(){
+  var c = document.querySelector('.hero-risers');
+  if(!c || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ctx = c.getContext('2d');
+  var MAIN = '234,67,53', SOFT = '242,139,130';
+  var LINE_A = 0.44, NODE_A = 0.82;
+  var W = 0, H = 0, dpr = 1;
+
+  /* fixed anchor slots — where the background nodes sit */
+  var SLOTS = [
+    {fx:.114, fy:.78}, {fx:.239, fy:.73}, {fx:.336, fy:.80},
+    {fx:.432, fy:.70}, {fx:.543, fy:.76}, {fx:.639, fy:.72},
+    {fx:.743, fy:.81}, {fx:.832, fy:.71}
+  ];
+  var slots = [];
+
+  function rand(a,b){ return a + Math.random()*(b-a); }
+
+  function resize(){
+    var r = c.parentElement.getBoundingClientRect();
+    W = r.width; H = r.height;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    c.width = W*dpr; c.height = H*dpr;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    slots = SLOTS.map(function(s, i){
+      return { fx:s.fx, fy:s.fy, phase:'wait', wait:rand(0, 2.6), path:null, d:0, speed:0, fade:0, soft:(i%3===0) };
+    });
+  }
+
+  /* straight vertical run upward, with right-angled jogs — no curves */
+  function buildPath(x, y){
+    var budget = y * rand(.55, .85);        // dies partway up, never reaches the top
+    var pts = [{x:x, y:y}], used = 0, guard = 0;
+    while(used < budget && guard++ < 10){
+      var run = Math.min(rand(70, 190), budget - used);
+      y -= run; pts.push({x:x, y:y}); used += run;
+      if(used < budget * .8 && Math.random() < .5){
+        var jog = rand(26, 78) * (Math.random() < .5 ? 1 : -1);
+        x = Math.max(10, Math.min(W-10, x + jog));
+        pts.push({x:x, y:y});
+        used += Math.abs(jog) * .5;
+      }
+    }
+    var segs = [], total = 0;
+    for(var i=1;i<pts.length;i++){
+      var dx=pts[i].x-pts[i-1].x, dy=pts[i].y-pts[i-1].y;
+      var len=Math.sqrt(dx*dx+dy*dy);
+      segs.push({a:pts[i-1], b:pts[i], len:len}); total+=len;
+    }
+    return {segs:segs, total:total};
+  }
+
+  function pointAt(p, dist){
+    var acc=0;
+    for(var i=0;i<p.segs.length;i++){
+      var s=p.segs[i];
+      if(acc+s.len>=dist){
+        var k=(dist-acc)/s.len;
+        return {x:s.a.x+(s.b.x-s.a.x)*k, y:s.a.y+(s.b.y-s.a.y)*k, i:i};
+      }
+      acc+=s.len;
+    }
+    var L=p.segs[p.segs.length-1];
+    return {x:L.b.x, y:L.b.y, i:p.segs.length-1};
+  }
+
+  var prev = 0;
+  function frame(now){
+    requestAnimationFrame(frame);
+    if(!prev) prev = now;
+    var dt = Math.min((now-prev)/1000, .05); prev = now;
+    ctx.clearRect(0,0,W,H);
+
+    for(var n=0;n<slots.length;n++){
+      var s = slots[n];
+      var ax = s.fx*W, ay = s.fy*H;
+      var col = s.soft ? SOFT : MAIN;
+
+      if(s.phase === 'wait'){
+        s.wait -= dt;
+        // the resting node, waiting in its place
+        ctx.fillStyle = 'rgba('+col+',0.30)';
+        ctx.beginPath(); ctx.arc(ax, ay, 2.2, 0, 6.284); ctx.fill();
+        if(s.wait <= 0){
+          s.path = buildPath(ax, ay);
+          s.d = 0; s.fade = 0; s.speed = rand(62, 104);   // shoots off, unhurried
+          s.phase = 'rise';
+        }
+        continue;
+      }
+
+      if(s.phase === 'rise'){
+        s.d += s.speed*dt;
+        s.fade = Math.min(1, s.fade + dt*2.4);
+        if(s.d >= s.path.total) s.phase = 'fade';
+      } else {
+        s.fade -= dt*1.3;
+        if(s.fade <= 0){ s.phase='wait'; s.wait = rand(.4, 2.2); continue; }
+      }
+
+      var head = pointAt(s.path, Math.min(s.d, s.path.total));
+      var A = s.fade;
+
+      ctx.save();
+      ctx.lineCap = 'butt';
+      ctx.lineJoin = 'miter';
+      ctx.shadowColor = 'rgba('+col+','+(0.5*A).toFixed(3)+')';
+      ctx.shadowBlur = 8;
+      for(var i=0;i<=head.i;i++){
+        var sg = s.path.segs[i];
+        var ex = (i===head.i)? head.x : sg.b.x;
+        var ey = (i===head.i)? head.y : sg.b.y;
+        var near = 1 - ((head.i - i)/Math.max(1, head.i+1))*0.7;
+        ctx.strokeStyle = 'rgba('+col+','+(LINE_A*A*near).toFixed(3)+')';
+        ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.moveTo(sg.a.x, sg.a.y); ctx.lineTo(ex, ey); ctx.stroke();
+      }
+      ctx.restore();
+
+      // right-angle junctions already passed
+      for(var j=1;j<=head.i;j++){
+        var cj = s.path.segs[j].a;
+        ctx.fillStyle = 'rgba('+col+','+(0.34*A).toFixed(3)+')';
+        ctx.fillRect(cj.x-1.6, cj.y-1.6, 3.2, 3.2);
+      }
+
+      // the node itself, at the head
+      var g = ctx.createRadialGradient(head.x, head.y, 0, head.x, head.y, 13);
+      g.addColorStop(0,'rgba('+col+','+(0.38*A).toFixed(3)+')');
+      g.addColorStop(1,'rgba('+col+',0)');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(head.x, head.y, 13, 0, 6.284); ctx.fill();
+      ctx.fillStyle = 'rgba('+col+','+(NODE_A*A).toFixed(3)+')';
+      ctx.beginPath(); ctx.arc(head.x, head.y, 2.7, 0, 6.284); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,'+(0.5*A).toFixed(3)+')';
+      ctx.beginPath(); ctx.arc(head.x, head.y, 1.1, 0, 6.284); ctx.fill();
+    }
+  }
+
+  var rt;
+  window.addEventListener('resize', function(){ clearTimeout(rt); rt=setTimeout(resize,180); });
+  resize();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
