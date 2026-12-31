@@ -7,10 +7,6 @@
 <meta name="description" content="Demo with sample data, built by MMT Consulting. All projects and links on this page are made up.">
 <title>Team Links Hub (Demo)</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='7' cy='7' r='6' fill='%234285f4'/%3E%3Ccircle cx='21' cy='7' r='6' fill='%23ea4335'/%3E%3Ccircle cx='7' cy='21' r='6' fill='%2334a853'/%3E%3Ccircle cx='21' cy='21' r='6' fill='%23fbbc04'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* Demo build: same layout, colours and motion as the team's links hub, filled with made-up sample projects. */
 :root {
@@ -107,7 +103,7 @@ kbd { font-family: var(--font-body); font-size: .75rem; font-weight: 500; color:
 .chip { height: 36px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--border); font-size: .875rem; font-weight: 500; background: var(--card); transition: background .2s, border-color .2s, color .2s; }
 .chip:hover { background: var(--surface); }
 .chip[aria-pressed="true"] { background: color-mix(in srgb, var(--g-blue) 16%, var(--card)); border-color: transparent; color: var(--g-blue); }
-:root:not([data-theme="dark"]) .chip[aria-pressed="true"] { color: #1967d2; }
+:root:not([data-theme="dark"]) .chip[aria-pressed="true"] { color: #1557B0; }
 :root[data-theme="dark"] .chip[aria-pressed="true"] { color: var(--g-blue); }
 
 /* grid */
@@ -129,6 +125,13 @@ kbd { font-family: var(--font-body); font-size: .75rem; font-weight: 500; color:
   will-change: transform;
 }
 .card.red { --c: var(--g-red); } .card.yellow { --c: var(--g-yellow); } .card.green { --c: var(--g-green); }
+/* Light theme: deeper tones behind white text and for the yellow heading word, so text meets WCAG AA. */
+:root:not([data-theme="dark"]) .card .open { background: #1967D2; }
+:root:not([data-theme="dark"]) .card.red .open { background: #C5221F; }
+:root:not([data-theme="dark"]) .card.green .open { background: #188038; }
+:root:not([data-theme="dark"]) .card.yellow .open { background: var(--g-yellow); }
+:root:not([data-theme="dark"]) .badge { background: #188038; }
+:root:not([data-theme="dark"]) h1 .c3 { color: #C26401; }
 .card::before { /* cursor spotlight */
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
   background: radial-gradient(260px circle at var(--mx) var(--my), color-mix(in srgb, var(--c) 18%, transparent), transparent 70%);
@@ -195,7 +198,7 @@ footer span { display: inline-flex; align-items: center; gap: 6px; }
   .open::after { border-radius: 24px; }
   .card-foot { flex-wrap: wrap; }
   .open, .copy { height: 44px; }
-  .key, .search kbd { display: none; }
+  .key, .search kbd, footer { display: none; }
   .search input { padding-right: 18px; }
 }
 @media (max-width: 480px) {
@@ -260,7 +263,6 @@ footer span { display: inline-flex; align-items: center; gap: 6px; }
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script>
 (function () {
   // SAMPLE DATA ONLY: every project, description and link below is made up for this demo.
@@ -296,7 +298,29 @@ footer span { display: inline-flex; align-items: center; gap: 6px; }
   var toastEl = document.getElementById("toast");
   var filter = "all";
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var hasGsap = typeof window.gsap !== "undefined";
+  // Motion uses the browser's own Web Animations API, so the page loads nothing from other sites.
+  var canAnimate = typeof Element.prototype.animate === "function";
+  var EASE_OUT = "cubic-bezier(.22,1,.36,1)";
+  function enter(targets, o) {
+    var list = typeof targets === "string" ? document.querySelectorAll(targets) : targets;
+    Array.prototype.forEach.call(list, function (el, i) {
+      el.animate(
+        [{ transform: "translateY(" + (o.y || 0) + "px) scale(" + (o.scale || 1) + ")", opacity: 0 }, { transform: "none", opacity: 1 }],
+        { duration: o.duration * 1000, delay: ((o.delay || 0) + i * (o.stagger || 0)) * 1000, easing: EASE_OUT, fill: "backwards" }
+      );
+    });
+  }
+  // Eases two numbers toward their targets and writes them with fmt(a, b) on each frame.
+  function follow(el, fmt) {
+    var a = 0, b = 0, ta = 0, tb = 0, raf = 0;
+    function step() {
+      a += (ta - a) * .18; b += (tb - b) * .18;
+      if (Math.abs(ta - a) < .01 && Math.abs(tb - b) < .01) { a = ta; b = tb; }
+      el.style.transform = (a || b) ? fmt(a, b) : "";
+      raf = (a !== ta || b !== tb) ? requestAnimationFrame(step) : 0;
+    }
+    return function (na, nb) { ta = na; tb = nb; if (!raf) raf = requestAnimationFrame(step); };
+  }
 
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
   function host(u) { return u.replace(/^https?:\/\//, ""); }
@@ -359,16 +383,15 @@ footer span { display: inline-flex; align-items: center; gap: 6px; }
     el.querySelector(".copy").addEventListener("click", function () { copy(p.url, p.name + " sample link copied"); });
 
     // spotlight + tilt
-    var rx = hasGsap && !reduce ? gsap.quickTo(el, "rotationX", { duration: .4, ease: "power2.out" }) : null;
-    var ry = hasGsap && !reduce ? gsap.quickTo(el, "rotationY", { duration: .4, ease: "power2.out" }) : null;
+    var tilt = canAnimate && !reduce ? follow(el, function (x, y) { return "rotateX(" + x + "deg) rotateY(" + y + "deg)"; }) : null;
     el.addEventListener("pointermove", function (e) {
       var r = el.getBoundingClientRect();
       var x = e.clientX - r.left, y = e.clientY - r.top;
       el.style.setProperty("--mx", x + "px");
       el.style.setProperty("--my", y + "px");
-      if (rx) { ry((x / r.width - .5) * 6); rx(-(y / r.height - .5) * 6); }
+      if (tilt) tilt(-(y / r.height - .5) * 6, (x / r.width - .5) * 6);
     });
-    el.addEventListener("pointerleave", function () { if (rx) { rx(0); ry(0); } });
+    el.addEventListener("pointerleave", function () { if (tilt) tilt(0, 0); });
   });
 
   var cards = Array.prototype.slice.call(grid.children);
@@ -393,11 +416,10 @@ footer span { display: inline-flex; align-items: center; gap: 6px; }
 
   function toast(msg) {
     toastEl.textContent = msg;
-    if (hasGsap && !reduce) {
-      gsap.killTweensOf(toastEl);
-      gsap.timeline()
-        .to(toastEl, { y: 0, opacity: 1, duration: .3, ease: "power3.out" })
-        .to(toastEl, { y: 24, opacity: 0, duration: .3, ease: "power2.in", delay: 1.8 });
+    if (canAnimate && !reduce) {
+      if (toast._a) toast._a.cancel();
+      var hid = { transform: "translate(-50%, 24px)", opacity: 0 }, vis = { transform: "translate(-50%, 0)", opacity: 1 };
+      toast._a = toastEl.animate([hid, Object.assign({ offset: .125 }, vis), Object.assign({ offset: .875 }, vis), hid], { duration: 2400, easing: "ease-out" });
     } else {
       toastEl.style.opacity = 1; toastEl.style.transform = "translate(-50%,0)";
       clearTimeout(toast._t);
@@ -415,7 +437,7 @@ footer span { display: inline-flex; align-items: center; gap: 6px; }
     });
     empty.style.display = shown.length ? "none" : "block";
     grid.classList.toggle("filtered", shown.length !== cards.length);
-    if (hasGsap && !reduce && shown.length) gsap.fromTo(shown, { y: 12, opacity: .0 }, { y: 0, opacity: 1, duration: .35, stagger: .04, ease: "power2.out", clearProps: "opacity,y" });
+    if (canAnimate && !reduce && shown.length) enter(shown, { y: 12, duration: .35, stagger: .04 });
   }
   q.addEventListener("input", apply);
   Array.prototype.forEach.call(document.querySelectorAll(".chip"), function (b) {
@@ -517,20 +539,19 @@ footer span { display: inline-flex; align-items: center; gap: 6px; }
   })();
 
   // entrance + ambient motion
-  if (hasGsap && !reduce) {
-    gsap.from(".brand, .top-actions", { y: -12, opacity: 0, duration: .5, ease: "power3.out", clearProps: "all" });
-    gsap.from(".hello, h1, .sub, .demo-note", { y: 24, opacity: 0, duration: .7, stagger: .1, ease: "power3.out", clearProps: "all" });
-    gsap.from(".search, .chip", { y: 16, opacity: 0, duration: .5, stagger: .05, delay: .25, ease: "power3.out", clearProps: "all" });
-    gsap.from(cards, { y: 36, opacity: 0, scale: .96, duration: .7, stagger: .09, delay: .35, ease: "power3.out", clearProps: "all" });
+  if (canAnimate && !reduce) {
+    enter(".brand, .top-actions", { y: -12, duration: .5 });
+    enter(".hello, h1, .sub, .demo-note", { y: 24, duration: .7, stagger: .1 });
+    enter(".search, .chip", { y: 16, duration: .5, stagger: .05, delay: .25 });
+    enter(cards, { y: 36, scale: .96, duration: .7, stagger: .09, delay: .35 });
     // magnetic buttons
     Array.prototype.forEach.call(document.querySelectorAll(".open"), function (b) {
-      var mx = gsap.quickTo(b, "x", { duration: .35, ease: "power2.out" });
-      var my = gsap.quickTo(b, "y", { duration: .35, ease: "power2.out" });
+      var move = follow(b, function (x, y) { return "translate(" + x + "px, " + y + "px)"; });
       b.addEventListener("pointermove", function (e) {
         var r = b.getBoundingClientRect();
-        mx((e.clientX - r.left - r.width / 2) * .25); my((e.clientY - r.top - r.height / 2) * .25);
+        move((e.clientX - r.left - r.width / 2) * .25, (e.clientY - r.top - r.height / 2) * .25);
       });
-      b.addEventListener("pointerleave", function () { mx(0); my(0); });
+      b.addEventListener("pointerleave", function () { move(0, 0); });
     });
   }
 })();
